@@ -1,0 +1,518 @@
+{
+ "promise": 240.0,
+ "days": [
+  112,
+  118,
+  124,
+  130,
+  136,
+  142
+ ],
+ "regions": [
+  111,
+  86,
+  140
+ ],
+ "settings": {
+  "recorded": {
+   "family": "recorded",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.6731,
+   "minutes": 202.2351,
+   "km": 56.8639,
+   "busy_sd": 170.0005
+  },
+  "fewest": {
+   "family": "fewest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.6861,
+   "minutes": 194.8938,
+   "km": 135.3624,
+   "busy_sd": 53.3219
+  },
+  "recorded in order": {
+   "family": "recorded in order",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.5783,
+   "minutes": 240.8229,
+   "km": 76.5609,
+   "busy_sd": 186.9249
+  },
+  "fewest in order": {
+   "family": "fewest in order",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.4344,
+   "minutes": 281.2141,
+   "km": 181.5727,
+   "busy_sd": 47.3298
+  },
+  "nearest room=1": {
+   "family": "nearest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.6965,
+   "minutes": 187.977,
+   "km": 117.3475,
+   "busy_sd": 68.3941
+  },
+  "nearest room=2": {
+   "family": "nearest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.6869,
+   "minutes": 191.9523,
+   "km": 112.1579,
+   "busy_sd": 129.9182
+  },
+  "nearest room=4": {
+   "family": "nearest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.6502,
+   "minutes": 200.7298,
+   "km": 94.5854,
+   "busy_sd": 179.0403
+  },
+  "nearest room=8": {
+   "family": "nearest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.5755,
+   "minutes": 221.462,
+   "km": 83.8473,
+   "busy_sd": 239.8507
+  },
+  "same_way room=1": {
+   "family": "same_way",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.7413,
+   "minutes": 178.782,
+   "km": 104.5728,
+   "busy_sd": 106.9943
+  },
+  "same_way room=2": {
+   "family": "same_way",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.7313,
+   "minutes": 177.068,
+   "km": 92.2238,
+   "busy_sd": 138.3214
+  },
+  "same_way room=4": {
+   "family": "same_way",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.699,
+   "minutes": 184.2586,
+   "km": 79.0625,
+   "busy_sd": 190.2654
+  },
+  "same_way room=8": {
+   "family": "same_way",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.5739,
+   "minutes": 217.01,
+   "km": 65.8551,
+   "busy_sd": 271.9796
+  },
+  "soonest late=0": {
+   "family": "soonest",
+   "every": 0,
+   "late": 0.0,
+   "on_time": 0.7961,
+   "minutes": 165.5413,
+   "km": 92.4335,
+   "busy_sd": 78.2716
+  },
+  "soonest late=2": {
+   "family": "soonest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.8027,
+   "minutes": 164.7879,
+   "km": 93.2948,
+   "busy_sd": 69.3668
+  },
+  "soonest late=5": {
+   "family": "soonest",
+   "every": 0,
+   "late": 5.0,
+   "on_time": 0.7861,
+   "minutes": 167.7431,
+   "km": 93.9595,
+   "busy_sd": 67.0598
+  },
+  "cheapest late=0": {
+   "family": "cheapest",
+   "every": 0,
+   "late": 0.0,
+   "on_time": 0.817,
+   "minutes": 160.1819,
+   "km": 73.7252,
+   "busy_sd": 85.6532
+  },
+  "cheapest late=2": {
+   "family": "cheapest",
+   "every": 0,
+   "late": 2.0,
+   "on_time": 0.8091,
+   "minutes": 163.256,
+   "km": 78.9614,
+   "busy_sd": 82.5691
+  },
+  "cheapest late=5": {
+   "family": "cheapest",
+   "every": 0,
+   "late": 5.0,
+   "on_time": 0.8036,
+   "minutes": 164.2281,
+   "km": 82.03,
+   "busy_sd": 78.5924
+  },
+  "together every=1 late=0": {
+   "family": "together",
+   "every": 1,
+   "late": 0.0,
+   "on_time": 0.816,
+   "minutes": 159.2743,
+   "km": 76.5766,
+   "busy_sd": 71.6065
+  },
+  "together every=1 late=2": {
+   "family": "together",
+   "every": 1,
+   "late": 2.0,
+   "on_time": 0.816,
+   "minutes": 161.6247,
+   "km": 81.7308,
+   "busy_sd": 70.9701
+  },
+  "together every=1 late=5": {
+   "family": "together",
+   "every": 1,
+   "late": 5.0,
+   "on_time": 0.8087,
+   "minutes": 162.3425,
+   "km": 82.4775,
+   "busy_sd": 62.9538
+  },
+  "together every=5 late=0": {
+   "family": "together",
+   "every": 5,
+   "late": 0.0,
+   "on_time": 0.8357,
+   "minutes": 157.3546,
+   "km": 74.6492,
+   "busy_sd": 72.9774
+  },
+  "together every=5 late=2": {
+   "family": "together",
+   "every": 5,
+   "late": 2.0,
+   "on_time": 0.8261,
+   "minutes": 158.6899,
+   "km": 76.8613,
+   "busy_sd": 65.682
+  },
+  "together every=5 late=5": {
+   "family": "together",
+   "every": 5,
+   "late": 5.0,
+   "on_time": 0.8347,
+   "minutes": 158.4393,
+   "km": 78.1353,
+   "busy_sd": 70.7285
+  },
+  "together every=10 late=0": {
+   "family": "together",
+   "every": 10,
+   "late": 0.0,
+   "on_time": 0.8158,
+   "minutes": 160.5504,
+   "km": 74.33,
+   "busy_sd": 82.3362
+  },
+  "together every=10 late=2": {
+   "family": "together",
+   "every": 10,
+   "late": 2.0,
+   "on_time": 0.8211,
+   "minutes": 162.1812,
+   "km": 77.394,
+   "busy_sd": 82.4351
+  },
+  "together every=10 late=5": {
+   "family": "together",
+   "every": 10,
+   "late": 5.0,
+   "on_time": 0.8122,
+   "minutes": 163.3847,
+   "km": 79.4192,
+   "busy_sd": 71.8662
+  },
+  "together every=15 late=0": {
+   "family": "together",
+   "every": 15,
+   "late": 0.0,
+   "on_time": 0.8209,
+   "minutes": 163.0862,
+   "km": 73.7036,
+   "busy_sd": 84.4836
+  },
+  "together every=15 late=2": {
+   "family": "together",
+   "every": 15,
+   "late": 2.0,
+   "on_time": 0.8238,
+   "minutes": 163.7284,
+   "km": 75.7326,
+   "busy_sd": 77.5411
+  },
+  "together every=15 late=5": {
+   "family": "together",
+   "every": 15,
+   "late": 5.0,
+   "on_time": 0.8212,
+   "minutes": 164.4899,
+   "km": 77.8056,
+   "busy_sd": 75.1489
+  },
+  "together every=20 late=0": {
+   "family": "together",
+   "every": 20,
+   "late": 0.0,
+   "on_time": 0.817,
+   "minutes": 161.3435,
+   "km": 70.7906,
+   "busy_sd": 87.8456
+  },
+  "together every=20 late=2": {
+   "family": "together",
+   "every": 20,
+   "late": 2.0,
+   "on_time": 0.8188,
+   "minutes": 162.7358,
+   "km": 75.8471,
+   "busy_sd": 78.6108
+  },
+  "together every=20 late=5": {
+   "family": "together",
+   "every": 20,
+   "late": 5.0,
+   "on_time": 0.8176,
+   "minutes": 163.2647,
+   "km": 77.01,
+   "busy_sd": 82.1855
+  },
+  "together every=30 late=0": {
+   "family": "together",
+   "every": 30,
+   "late": 0.0,
+   "on_time": 0.8322,
+   "minutes": 160.3135,
+   "km": 69.433,
+   "busy_sd": 88.7485
+  },
+  "together every=30 late=2": {
+   "family": "together",
+   "every": 30,
+   "late": 2.0,
+   "on_time": 0.8217,
+   "minutes": 162.5323,
+   "km": 73.6149,
+   "busy_sd": 80.0863
+  },
+  "together every=30 late=5": {
+   "family": "together",
+   "every": 30,
+   "late": 5.0,
+   "on_time": 0.8251,
+   "minutes": 164.0287,
+   "km": 75.9215,
+   "busy_sd": 77.8358
+  },
+  "together again every=1 late=0": {
+   "family": "together again",
+   "every": 1,
+   "late": 0.0,
+   "on_time": 0.8407,
+   "minutes": 155.0088,
+   "km": 71.9594,
+   "busy_sd": 78.3823
+  },
+  "together again every=1 late=2": {
+   "family": "together again",
+   "every": 1,
+   "late": 2.0,
+   "on_time": 0.8412,
+   "minutes": 156.4978,
+   "km": 74.8097,
+   "busy_sd": 70.8468
+  },
+  "together again every=1 late=5": {
+   "family": "together again",
+   "every": 1,
+   "late": 5.0,
+   "on_time": 0.8367,
+   "minutes": 156.5759,
+   "km": 76.0386,
+   "busy_sd": 78.8218
+  },
+  "together again every=5 late=0": {
+   "family": "together again",
+   "every": 5,
+   "late": 0.0,
+   "on_time": 0.8489,
+   "minutes": 155.8163,
+   "km": 70.1987,
+   "busy_sd": 81.5478
+  },
+  "together again every=5 late=2": {
+   "family": "together again",
+   "every": 5,
+   "late": 2.0,
+   "on_time": 0.8498,
+   "minutes": 155.4801,
+   "km": 73.0746,
+   "busy_sd": 72.8519
+  },
+  "together again every=5 late=5": {
+   "family": "together again",
+   "every": 5,
+   "late": 5.0,
+   "on_time": 0.8516,
+   "minutes": 155.0857,
+   "km": 72.8761,
+   "busy_sd": 75.4742
+  },
+  "together again every=10 late=0": {
+   "family": "together again",
+   "every": 10,
+   "late": 0.0,
+   "on_time": 0.8286,
+   "minutes": 158.8853,
+   "km": 71.8569,
+   "busy_sd": 83.5217
+  },
+  "together again every=10 late=2": {
+   "family": "together again",
+   "every": 10,
+   "late": 2.0,
+   "on_time": 0.8313,
+   "minutes": 158.6371,
+   "km": 73.316,
+   "busy_sd": 77.2757
+  },
+  "together again every=10 late=5": {
+   "family": "together again",
+   "every": 10,
+   "late": 5.0,
+   "on_time": 0.8259,
+   "minutes": 160.847,
+   "km": 75.1679,
+   "busy_sd": 80.0746
+  },
+  "together again every=15 late=0": {
+   "family": "together again",
+   "every": 15,
+   "late": 0.0,
+   "on_time": 0.8332,
+   "minutes": 159.8293,
+   "km": 70.6817,
+   "busy_sd": 82.2496
+  },
+  "together again every=15 late=2": {
+   "family": "together again",
+   "every": 15,
+   "late": 2.0,
+   "on_time": 0.8299,
+   "minutes": 161.7394,
+   "km": 74.1539,
+   "busy_sd": 70.6294
+  },
+  "together again every=15 late=5": {
+   "family": "together again",
+   "every": 15,
+   "late": 5.0,
+   "on_time": 0.8253,
+   "minutes": 162.1728,
+   "km": 73.851,
+   "busy_sd": 73.063
+  },
+  "together again every=20 late=0": {
+   "family": "together again",
+   "every": 20,
+   "late": 0.0,
+   "on_time": 0.8286,
+   "minutes": 159.0324,
+   "km": 69.0597,
+   "busy_sd": 93.5594
+  },
+  "together again every=20 late=2": {
+   "family": "together again",
+   "every": 20,
+   "late": 2.0,
+   "on_time": 0.8217,
+   "minutes": 160.6046,
+   "km": 73.3225,
+   "busy_sd": 81.3644
+  },
+  "together again every=20 late=5": {
+   "family": "together again",
+   "every": 20,
+   "late": 5.0,
+   "on_time": 0.8155,
+   "minutes": 161.7811,
+   "km": 73.983,
+   "busy_sd": 79.8189
+  },
+  "together again every=30 late=0": {
+   "family": "together again",
+   "every": 30,
+   "late": 0.0,
+   "on_time": 0.8386,
+   "minutes": 159.8619,
+   "km": 68.1969,
+   "busy_sd": 89.2931
+  },
+  "together again every=30 late=2": {
+   "family": "together again",
+   "every": 30,
+   "late": 2.0,
+   "on_time": 0.8327,
+   "minutes": 161.2778,
+   "km": 71.4392,
+   "busy_sd": 81.7033
+  },
+  "together again every=30 late=5": {
+   "family": "together again",
+   "every": 30,
+   "late": 5.0,
+   "on_time": 0.8332,
+   "minutes": 162.4571,
+   "km": 73.9883,
+   "busy_sd": 78.6096
+  }
+ },
+ "chosen": {
+  "recorded": "recorded",
+  "fewest": "fewest",
+  "recorded in order": "recorded in order",
+  "fewest in order": "fewest in order",
+  "nearest": "nearest room=1",
+  "same_way": "same_way room=1",
+  "soonest": "soonest late=2",
+  "cheapest": "cheapest late=0",
+  "together": "together every=5 late=0",
+  "together again": "together again every=5 late=5"
+ },
+ "best_at_once": "cheapest late=0",
+ "best_together": "together again every=5 late=5"
+}

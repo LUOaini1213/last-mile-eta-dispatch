@@ -1,0 +1,91 @@
+{
+ "commit": "d3e8c7b",
+ "when": "2026-12-28 17:35",
+ "rows": [
+  {
+   "city": "yt",
+   "method": "table",
+   "stored": 116.9441,
+   "now": 116.9441
+  },
+  {
+   "city": "yt",
+   "method": "table_courier",
+   "stored": 113.342,
+   "now": 113.342
+  },
+  {
+   "city": "yt",
+   "method": "habit",
+   "stored": 86.7207,
+   "now": 86.7207
+  },
+  {
+   "city": "yt",
+   "method": "nearby",
+   "stored": 75.4426,
+   "now": 75.4426
+  },
+  {
+   "city": "yt",
+   "method": "linear",
+   "stored": 74.1247,
+   "now": 74.1247
+  },
+  {
+   "city": "yt",
+   "method": "trees",
+   "stored": 73.0101,
+   "now": 73.0101
+  },
+  {
+   "city": "yt",
+   "method": "network",
+   "stored": 72.2697,
+   "now": 72.2697
+  },
+  {
+   "city": "jl",
+   "method": "table",
+   "stored": 111.0637,
+   "now": 111.0637
+  },
+  {
+   "city": "jl",
+   "method": "table_courier",
+   "stored": 111.7572,
+   "now": 111.7572
+  },
+  {
+   "city": "jl",
+   "method": "habit",
+   "stored": 93.3451,
+   "now": 93.3451
+  },
+  {
+   "city": "jl",
+   "method": "nearby",
+   "stored": 69.8675,
+   "now": 69.8675
+  },
+  {
+   "city": "jl",
+   "method": "linear",
+   "stored": 75.9958,
+   "now": 75.9958
+  },
+  {
+   "city": "jl",
+   "method": "trees",
+   "stored": 88.8262,
+   "now": 88.8262
+  },
+  {
+   "city": "jl",
+   "method": "network",
+   "stored": 82.768,
+   "now": 82.768
+  }
+ ],
+ "largest_difference": 0.0
+}

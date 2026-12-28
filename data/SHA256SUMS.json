@@ -1,0 +1,18 @@
+{
+  "delivery_yt.parquet": {
+    "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/e1f85a3339848b9eb606ce543fcaaba3f4be1893/data/delivery_yt-00000-of-00001-cc85c1fcb1d10955.parquet",
+    "sha256": "2c5e5566ca8e4976e215822d8d5f3d5db157aba0dfe85a952b0cb357dee0ec5d",
+    "bytes": 14807092
+  },
+  "delivery_jl.parquet": {
+    "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/e1f85a3339848b9eb606ce543fcaaba3f4be1893/data/delivery_jl-00000-of-00001-a4fbefe3c368583c.parquet",
+    "sha256": "ed0296b83d84f739bb91ab3d3cf1a430cf71e3793e25ddf50f88aa3ef34b51fc",
+    "bytes": 2271457
+  },
+  "courier_detailed_trajectory.zip": {
+    "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe/resolve/be2cec02775cafc8d52230303f32134382bcc50b/courier_detailed_trajectory.zip",
+    "sha256": "68ca61378d5521844abab0249d72bc340e6aa24e9d6b11a64ced4a6f06b9d098",
+    "bytes": 160005925,
+    "optional": true
+  }
+}

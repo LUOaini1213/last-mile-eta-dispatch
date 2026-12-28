@@ -1,0 +1,73 @@
+{
+ "known": 5.0,
+ "rounds": 20,
+ "waves": 16636,
+ "mean_load": 11.7308,
+ "made_up": {
+  "everything recorded": {
+   "naive": {
+    "mean": 11.6345,
+    "off": 1.3269,
+    "low": 11.3847,
+    "high": 11.9042
+   },
+   "regression": {
+    "mean": 5.0225,
+    "off": 0.0045,
+    "low": 4.8252,
+    "high": 5.255
+   },
+   "matching": {
+    "mean": 5.0672,
+    "off": 0.0134,
+    "low": 4.7124,
+    "high": 5.3882
+   }
+  },
+  "something not recorded": {
+   "naive": {
+    "mean": 12.0942,
+    "off": 1.4188,
+    "low": 11.9098,
+    "high": 12.2793
+   },
+   "regression": {
+    "mean": 8.1352,
+    "off": 0.627,
+    "low": 7.9725,
+    "high": 8.3014
+   },
+   "matching": {
+    "mean": 8.1145,
+    "off": 0.6229,
+    "low": 7.8658,
+    "high": 8.3934
+   }
+  }
+ },
+ "passed": {
+  "regression": true,
+  "matching": true
+ },
+ "real": {
+  "naive": -3.294,
+  "mean_minutes": 248.5418,
+  "regression": {
+   "minutes_per_parcel": 1.2148,
+   "interval": [
+    0.0753,
+    2.3543
+   ],
+   "waves": 16636
+  },
+  "matching": {
+   "minutes_per_parcel": 0.5128,
+   "interval": [
+    -0.9054,
+    1.5574
+   ],
+   "pairs": 5101,
+   "more_parcels": 7.2935
+  }
+ }
+}

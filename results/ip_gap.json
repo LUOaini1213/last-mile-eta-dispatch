@@ -1,0 +1,32 @@
+{
+ "4": {
+  "moments": 24,
+  "columns_per_courier": 15,
+  "exact": 1009.0432,
+  "quick_extra": 0.004,
+  "quick_same": 19,
+  "quick_worst": 0.0514,
+  "one_by_one_extra": 0.0169,
+  "seconds": 0.0694
+ },
+ "6": {
+  "moments": 24,
+  "columns_per_courier": 63,
+  "exact": 2024.4402,
+  "quick_extra": 0.0078,
+  "quick_same": 6,
+  "quick_worst": 0.0557,
+  "one_by_one_extra": 0.0185,
+  "seconds": 0.5196
+ },
+ "8": {
+  "moments": 24,
+  "columns_per_courier": 255,
+  "exact": 1758.5105,
+  "quick_extra": 0.0123,
+  "quick_same": 3,
+  "quick_worst": 0.0586,
+  "one_by_one_extra": 0.03,
+  "seconds": 2.4104
+ }
+}

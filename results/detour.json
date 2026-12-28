@@ -1,0 +1,45 @@
+{
+ "courier_days": 14592,
+ "trips": 413375,
+ "by_distance": [
+  {
+   "from_m": 200,
+   "to_m": 500,
+   "trips": 106047,
+   "median": 1.553,
+   "p25": 1.11,
+   "p75": 2.512,
+   "km_h": 7.3
+  },
+  {
+   "from_m": 500,
+   "to_m": 1000,
+   "trips": 53750,
+   "median": 1.567,
+   "p25": 1.217,
+   "p75": 2.261,
+   "km_h": 9.9
+  },
+  {
+   "from_m": 1000,
+   "to_m": 2000,
+   "trips": 30407,
+   "median": 1.47,
+   "p25": 1.232,
+   "p75": 1.929,
+   "km_h": 12.9
+  },
+  {
+   "from_m": 2000,
+   "to_m": 5000,
+   "trips": 17377,
+   "median": 1.35,
+   "p25": 1.203,
+   "p75": 1.597,
+   "km_h": 17.2
+  }
+ ],
+ "factor": 1.48,
+ "factor_trips": 101534,
+ "note": "median over trips of 0.5 to 5 km straight line, all cities in the track file, one point a minute"
+}

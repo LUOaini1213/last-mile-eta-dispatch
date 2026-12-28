@@ -1,0 +1,134 @@
+{
+ "minutes_per_parcel": {
+  "111": 18.8939,
+  "86": 23.109,
+  "140": 22.4775
+ },
+ "target": 0.9,
+ "table": {
+  "0.6": {
+   "on_time": 0.9599,
+   "minutes": 118.1721,
+   "paid": 96.5758
+  },
+  "0.7": {
+   "on_time": 0.9494,
+   "minutes": 126.6722,
+   "paid": 84.4584
+  },
+  "0.8": {
+   "on_time": 0.9144,
+   "minutes": 140.1748,
+   "paid": 77.934
+  },
+  "0.9": {
+   "on_time": 0.884,
+   "minutes": 147.8368,
+   "paid": 70.856
+  },
+  "1.0": {
+   "on_time": 0.8691,
+   "minutes": 154.9188,
+   "paid": 67.4872
+  }
+ },
+ "chosen": 0.8,
+ "one_shift": {
+  "8-14": {
+   "start": 8,
+   "length": 6,
+   "break": null,
+   "on_time": 0.8577,
+   "minutes": 122.977,
+   "paid": 78.5808
+  },
+  "9-15": {
+   "start": 9,
+   "length": 6,
+   "break": null,
+   "on_time": 0.8906,
+   "minutes": 127.0327,
+   "paid": 76.2002
+  },
+  "10-16": {
+   "start": 10,
+   "length": 6,
+   "break": null,
+   "on_time": 0.8899,
+   "minutes": 145.5408,
+   "paid": 74.1909
+  },
+  "11-17": {
+   "start": 11,
+   "length": 6,
+   "break": null,
+   "on_time": 0.7848,
+   "minutes": 182.1593,
+   "paid": 74.1444
+  },
+  "8-17": {
+   "start": 8,
+   "length": 9,
+   "break": 12,
+   "on_time": 0.7391,
+   "minutes": 169.4314,
+   "paid": 78.451
+  },
+  "9-18": {
+   "start": 9,
+   "length": 9,
+   "break": 13,
+   "on_time": 0.7759,
+   "minutes": 165.6879,
+   "paid": 76.3625
+  },
+  "10-19": {
+   "start": 10,
+   "length": 9,
+   "break": 14,
+   "on_time": 0.7741,
+   "minutes": 179.6225,
+   "paid": 75.8256
+  },
+  "11-20": {
+   "start": 11,
+   "length": 9,
+   "break": 15,
+   "on_time": 0.6557,
+   "minutes": 211.2802,
+   "paid": 75.2598
+  }
+ },
+ "one_shift_chosen": "9-15",
+ "late_shift": {
+  "1 from 13": {
+   "late": 1,
+   "start": 13,
+   "on_time": 0.9138,
+   "minutes": 138.8082,
+   "paid": 78.2461
+  },
+  "1 from 14": {
+   "late": 1,
+   "start": 14,
+   "on_time": 0.9182,
+   "minutes": 139.7426,
+   "paid": 77.9352
+  },
+  "2 from 13": {
+   "late": 2,
+   "start": 13,
+   "on_time": 0.8968,
+   "minutes": 142.0324,
+   "paid": 77.4055
+  },
+  "2 from 14": {
+   "late": 2,
+   "start": 14,
+   "on_time": 0.9036,
+   "minutes": 141.4938,
+   "paid": 77.4508
+  }
+ },
+ "late_shift_chosen": "1 from 14"
+}

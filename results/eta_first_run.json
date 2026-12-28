@@ -1,0 +1,88 @@
+{
+ "commit": "bc57c6c",
+ "when": "2026-12-28 15:32",
+ "note": "first run on the final days, without the rule and the information about similar past parcels",
+ "settings": {
+  "linear": "linear shrink=1 rounds=30",
+  "trees": "trees leaves=127 least=50",
+  "network": "network hidden=256,64 courier=16 rate=0.001 drop=0.3"
+ },
+ "cities": {
+  "yt": {
+   "table": {
+    "mae": 116.9441,
+    "within30": 0.1719,
+    "cover": 0.9108,
+    "width": 474.1271
+   },
+   "table_courier": {
+    "mae": 113.342,
+    "within30": 0.1815,
+    "cover": 0.9109,
+    "width": 453.641
+   },
+   "habit": {
+    "mae": 86.7207,
+    "within30": 0.2924,
+    "cover": 0.8982,
+    "width": 405.6617
+   },
+   "linear": {
+    "mae": 81.2183,
+    "within30": 0.3096,
+    "cover": 0.902,
+    "width": 403.0672
+   },
+   "trees": {
+    "mae": 76.1376,
+    "within30": 0.3378,
+    "cover": 0.8938,
+    "width": 348.4534
+   },
+   "network": {
+    "mae": 76.8359,
+    "within30": 0.3345,
+    "cover": 0.8924,
+    "width": 345.7837
+   }
+  },
+  "jl": {
+   "table": {
+    "mae": 111.0637,
+    "within30": 0.1846,
+    "cover": 0.8497,
+    "width": 431.0732
+   },
+   "table_courier": {
+    "mae": 111.7572,
+    "within30": 0.1926,
+    "cover": 0.8501,
+    "width": 425.6036
+   },
+   "habit": {
+    "mae": 93.3451,
+    "within30": 0.2581,
+    "cover": 0.8704,
+    "width": 358.7343
+   },
+   "linear": {
+    "mae": 85.2253,
+    "within30": 0.3114,
+    "cover": 0.8704,
+    "width": 352.1537
+   },
+   "trees": {
+    "mae": 92.1044,
+    "within30": 0.3349,
+    "cover": 0.8696,
+    "width": 344.0608
+   },
+   "network": {
+    "mae": 89.9439,
+    "within30": 0.3246,
+    "cover": 0.8611,
+    "width": 334.7628
+   }
+  }
+ }
+}

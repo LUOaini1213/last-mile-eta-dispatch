@@ -1,0 +1,29 @@
+{
+ "simple": "nearby",
+ "model": "network",
+ "gain_over_simple": 0.0421,
+ "gain_over_simple_jl": -0.1846,
+ "network_minus_trees": -0.7404,
+ "together_on_time_points": 3.09,
+ "together_minutes_share": 0.0247,
+ "together_on_time_low": 1.59,
+ "together_on_time_high": 3.3,
+ "together_km_share": 0.0065,
+ "flips": [],
+ "largest_quick_extra": 0.0123,
+ "staffing_points": 18.72,
+ "staffing_points_one": 0.82,
+ "staffing_points_late": -0.8,
+ "staffing_ok_against_flat": true,
+ "failed": {
+  "1 模型比最好的简单办法少不到 10%": true,
+  "2 小网络不如梯度提升树": false,
+  "3 90% 区间没有落在 87% 到 93%": false,
+  "4 攒单派没有明显好处": false,
+  "5 启发式比整数规划高 3% 以上": false,
+  "6 预估错 20% 时先后倒过来": false,
+  "7 按单量排班，比更强的对照（同一个班次，留一个人晚点来）准时率高不到 1 个百分点": true,
+  "8 影响估计在合成数据上偏差超过 10%": false,
+  "9 有派单记录没通过检查，或特征看到了以后的事": false
+ }
+}

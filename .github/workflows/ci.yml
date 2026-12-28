@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned dependencies and the CPU build of PyTorch
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip install -r requirements-torch.txt
+      - name: Tests on made-up data, and the numbers in the README and the page
+        run: python -m pytest
+      - name: README, results page and web page are what the stored results give
+        run: python scripts/build_readme.py --check && python scripts/build_page.py --check

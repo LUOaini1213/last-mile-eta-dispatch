@@ -1,0 +1,19 @@
+{
+ "trees, everything": 73.284,
+ "gain_share": {
+  "near_left": 0.423,
+  "courier": 0.108,
+  "ca_dur": 0.057,
+  "r_dur": 0.043,
+  "c_count": 0.043,
+  "dist": 0.036,
+  "c_dur": 0.036,
+  "minute": 0.035
+ },
+ "trees, no habits of the past weeks": 85.961,
+ "trees, no similar past parcels": 75.734,
+ "trees, no state of the courier today": 74.288,
+ "trees, no distance": 74.41,
+ "network, everything": 72.878,
+ "network, courier hidden": 72.756
+}

@@ -1,0 +1,1579 @@
+{
+ "commit": "d3e8c7b",
+ "use": 0.8,
+ "dispatch": "together again",
+ "regions": {
+  "111": {
+   "volume": [
+    9.5,
+    15.8929,
+    112.7143,
+    67.9286,
+    10.7857,
+    3.7143,
+    6.3571,
+    6.6786,
+    4.8571,
+    2.1429,
+    1.9643,
+    1.5714
+   ],
+   "shifts": [
+    {
+     "start": 10,
+     "end": 14,
+     "break": null,
+     "couriers": 1
+    },
+    {
+     "start": 8,
+     "end": 14,
+     "break": null,
+     "couriers": 2
+    },
+    {
+     "start": 9,
+     "end": 15,
+     "break": null,
+     "couriers": 5
+    },
+    {
+     "start": 10,
+     "end": 16,
+     "break": null,
+     "couriers": 4
+    },
+    {
+     "start": 11,
+     "end": 17,
+     "break": null,
+     "couriers": 2
+    },
+    {
+     "start": 11,
+     "end": 20,
+     "break": 15,
+     "couriers": 2
+    }
+   ],
+   "on_duty": [
+    2,
+    7,
+    12,
+    16,
+    16,
+    16,
+    13,
+    6,
+    4,
+    2,
+    2,
+    2
+   ],
+   "hours": 98.0,
+   "one_people": 17,
+   "one": {
+    "on_time": 0.9107,
+    "minutes": 113.4809,
+    "paid": 108.8385,
+    "left": 18.5,
+    "overtime": 6.8385
+   },
+   "late": {
+    "on_time": 0.9295,
+    "minutes": 128.9557,
+    "paid": 110.9531,
+    "left": 0.2,
+    "overtime": 8.9531
+   },
+   "flat_level": 9,
+   "flat_hours": 108,
+   "planned": {
+    "on_time": 0.9535,
+    "minutes": 124.2444,
+    "paid": 106.1148,
+    "left": 0.2,
+    "overtime": 8.1148
+   },
+   "flat": {
+    "9": {
+     "hours": 108.0,
+     "on_time": 0.7153,
+     "minutes": 172.3966,
+     "paid": 137.9352,
+     "left": 0.2
+    },
+    "10": {
+     "hours": 120.0,
+     "on_time": 0.763,
+     "minutes": 161.3893,
+     "paid": 147.7959,
+     "left": 0.2
+    },
+    "11": {
+     "hours": 132.0,
+     "on_time": 0.8245,
+     "minutes": 147.6011,
+     "paid": 157.2822,
+     "left": 0.2
+    },
+    "12": {
+     "hours": 144.0,
+     "on_time": 0.872,
+     "minutes": 138.3217,
+     "paid": 166.6648,
+     "left": 0.2
+    },
+    "13": {
+     "hours": 156.0,
+     "on_time": 0.8881,
+     "minutes": 131.3241,
+     "paid": 176.8774,
+     "left": 0.2
+    },
+    "14": {
+     "hours": 168.0,
+     "on_time": 0.9288,
+     "minutes": 122.8606,
+     "paid": 186.6312,
+     "left": 0.2
+    },
+    "15": {
+     "hours": 180.0,
+     "on_time": 0.9446,
+     "minutes": 117.1396,
+     "paid": 196.4936,
+     "left": 0.2
+    }
+   }
+  },
+  "86": {
+   "volume": [
+    33.8929,
+    58.3929,
+    17.8214,
+    3.75,
+    6.1429,
+    8.25,
+    6.0357,
+    1.8929,
+    2.5714,
+    0.75,
+    1.4643,
+    0.75
+   ],
+   "shifts": [
+    {
+     "start": 8,
+     "end": 14,
+     "break": null,
+     "couriers": 8
+    },
+    {
+     "start": 13,
+     "end": 19,
+     "break": null,
+     "couriers": 1
+    },
+    {
+     "start": 9,
+     "end": 18,
+     "break": 13,
+     "couriers": 1
+    },
+    {
+     "start": 11,
+     "end": 20,
+     "break": 15,
+     "couriers": 1
+    }
+   ],
+   "on_duty": [
+    8,
+    9,
+    9,
+    10,
+    10,
+    10,
+    3,
+    2,
+    3,
+    3,
+    2,
+    1
+   ],
+   "hours": 70.0,
+   "one_people": 12,
+   "one": {
+    "on_time": 0.9586,
+    "minutes": 103.9543,
+    "paid": 74.3369,
+    "left": 3.4,
+    "overtime": 2.3369
+   },
+   "late": {
+    "on_time": 0.9858,
+    "minutes": 108.0657,
+    "paid": 73.3836,
+    "left": 0.3,
+    "overtime": 1.3836
+   },
+   "flat_level": 6,
+   "flat_hours": 72,
+   "planned": {
+    "on_time": 0.9544,
+    "minutes": 118.551,
+    "paid": 72.1573,
+    "left": 0.3,
+    "overtime": 2.1573
+   },
+   "flat": {
+    "6": {
+     "hours": 72.0,
+     "on_time": 0.8498,
+     "minutes": 153.7777,
+     "paid": 79.8436,
+     "left": 0.3
+    },
+    "7": {
+     "hours": 84.0,
+     "on_time": 0.9127,
+     "minutes": 138.309,
+     "paid": 90.1631,
+     "left": 0.3
+    },
+    "8": {
+     "hours": 96.0,
+     "on_time": 0.9278,
+     "minutes": 128.1963,
+     "paid": 100.9346,
+     "left": 0.3
+    },
+    "9": {
+     "hours": 108.0,
+     "on_time": 0.9527,
+     "minutes": 119.704,
+     "paid": 111.9126,
+     "left": 0.3
+    },
+    "10": {
+     "hours": 120.0,
+     "on_time": 0.9692,
+     "minutes": 111.0131,
+     "paid": 123.3401,
+     "left": 0.3
+    }
+   }
+  },
+  "140": {
+   "volume": [
+    32.7857,
+    50.3571,
+    8.1071,
+    5.0714,
+    5.1071,
+    1.8929,
+    2.7143,
+    2.8214,
+    3.0357,
+    1.1071,
+    0.3214,
+    0.2143
+   ],
+   "shifts": [
+    {
+     "start": 8,
+     "end": 14,
+     "break": null,
+     "couriers": 8
+    },
+    {
+     "start": 14,
+     "end": 20,
+     "break": null,
+     "couriers": 1
+    }
+   ],
+   "on_duty": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hours": 54.0,
+   "one_people": 9,
+   "one": {
+    "on_time": 0.9603,
+    "minutes": 124.5474,
+    "paid": 55.0856,
+    "left": 2.8,
+    "overtime": 1.0856
+   },
+   "late": {
+    "on_time": 0.9629,
+    "minutes": 134.168,
+    "paid": 54.7679,
+    "left": 0.2,
+    "overtime": 0.7679
+   },
+   "flat_level": 5,
+   "flat_hours": 60,
+   "planned": {
+    "on_time": 0.9463,
+    "minutes": 132.9215,
+    "paid": 56.6942,
+    "left": 0.2,
+    "overtime": 2.6942
+   },
+   "flat": {
+    "5": {
+     "hours": 60.0,
+     "on_time": 0.7276,
+     "minutes": 185.2712,
+     "paid": 68.027,
+     "left": 0.2
+    },
+    "6": {
+     "hours": 72.0,
+     "on_time": 0.8314,
+     "minutes": 161.1398,
+     "paid": 77.5333,
+     "left": 0.2
+    },
+    "7": {
+     "hours": 84.0,
+     "on_time": 0.9242,
+     "minutes": 142.493,
+     "paid": 87.5602,
+     "left": 0.2
+    },
+    "8": {
+     "hours": 96.0,
+     "on_time": 0.9463,
+     "minutes": 131.3069,
+     "paid": 98.6203,
+     "left": 0.2
+    }
+   }
+  }
+ },
+ "rows": {
+  "planned": [
+   {
+    "region": 111,
+    "day": 147,
+    "on_time": 0.9751,
+    "minutes": 100.9398,
+    "left": 1,
+    "paid": 103.334,
+    "overtime": 5.334
+   },
+   {
+    "region": 111,
+    "day": 151,
+    "on_time": 0.9958,
+    "minutes": 108.8393,
+    "left": 0,
+    "paid": 100.6499,
+    "overtime": 2.6499
+   },
+   {
+    "region": 111,
+    "day": 155,
+    "on_time": 0.9683,
+    "minutes": 96.6421,
+    "left": 0,
+    "paid": 99.5467,
+    "overtime": 1.5467
+   },
+   {
+    "region": 111,
+    "day": 159,
+    "on_time": 0.9331,
+    "minutes": 125.9457,
+    "left": 0,
+    "paid": 106.5505,
+    "overtime": 8.5505
+   },
+   {
+    "region": 111,
+    "day": 163,
+    "on_time": 0.9712,
+    "minutes": 138.6897,
+    "left": 0,
+    "paid": 103.954,
+    "overtime": 5.954
+   },
+   {
+    "region": 111,
+    "day": 167,
+    "on_time": 0.9496,
+    "minutes": 132.5159,
+    "left": 1,
+    "paid": 102.8643,
+    "overtime": 4.8643
+   },
+   {
+    "region": 111,
+    "day": 171,
+    "on_time": 0.9633,
+    "minutes": 134.8407,
+    "left": 0,
+    "paid": 102.5643,
+    "overtime": 4.5643
+   },
+   {
+    "region": 111,
+    "day": 175,
+    "on_time": 0.9431,
+    "minutes": 128.3561,
+    "left": 0,
+    "paid": 100.2572,
+    "overtime": 2.2572
+   },
+   {
+    "region": 111,
+    "day": 179,
+    "on_time": 0.9194,
+    "minutes": 131.6391,
+    "left": 0,
+    "paid": 122.7921,
+    "overtime": 24.7921
+   },
+   {
+    "region": 111,
+    "day": 183,
+    "on_time": 0.9158,
+    "minutes": 144.0354,
+    "left": 0,
+    "paid": 118.6351,
+    "overtime": 20.6351
+   },
+   {
+    "region": 86,
+    "day": 147,
+    "on_time": 1.0,
+    "minutes": 119.3415,
+    "left": 0,
+    "paid": 70.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 151,
+    "on_time": 0.9855,
+    "minutes": 84.0826,
+    "left": 1,
+    "paid": 70.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 155,
+    "on_time": 0.9851,
+    "minutes": 95.7895,
+    "left": 1,
+    "paid": 70.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 159,
+    "on_time": 1.0,
+    "minutes": 98.7877,
+    "left": 0,
+    "paid": 71.0735,
+    "overtime": 1.0735
+   },
+   {
+    "region": 86,
+    "day": 163,
+    "on_time": 0.9913,
+    "minutes": 119.135,
+    "left": 1,
+    "paid": 70.4385,
+    "overtime": 0.4385
+   },
+   {
+    "region": 86,
+    "day": 167,
+    "on_time": 0.9621,
+    "minutes": 124.9203,
+    "left": 0,
+    "paid": 72.9472,
+    "overtime": 2.9472
+   },
+   {
+    "region": 86,
+    "day": 171,
+    "on_time": 1.0,
+    "minutes": 122.1108,
+    "left": 0,
+    "paid": 70.0148,
+    "overtime": 0.0148
+   },
+   {
+    "region": 86,
+    "day": 175,
+    "on_time": 0.9225,
+    "minutes": 138.9259,
+    "left": 0,
+    "paid": 72.4085,
+    "overtime": 2.4085
+   },
+   {
+    "region": 86,
+    "day": 179,
+    "on_time": 0.6976,
+    "minutes": 174.7884,
+    "left": 0,
+    "paid": 84.6908,
+    "overtime": 14.6908
+   },
+   {
+    "region": 86,
+    "day": 183,
+    "on_time": 1.0,
+    "minutes": 107.628,
+    "left": 0,
+    "paid": 70.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 147,
+    "on_time": 0.8605,
+    "minutes": 156.5297,
+    "left": 0,
+    "paid": 61.6613,
+    "overtime": 7.6613
+   },
+   {
+    "region": 140,
+    "day": 151,
+    "on_time": 0.9429,
+    "minutes": 128.7737,
+    "left": 0,
+    "paid": 59.0246,
+    "overtime": 5.0246
+   },
+   {
+    "region": 140,
+    "day": 155,
+    "on_time": 0.9798,
+    "minutes": 131.2516,
+    "left": 0,
+    "paid": 56.2795,
+    "overtime": 2.2795
+   },
+   {
+    "region": 140,
+    "day": 159,
+    "on_time": 0.8981,
+    "minutes": 153.5666,
+    "left": 0,
+    "paid": 57.9021,
+    "overtime": 3.9021
+   },
+   {
+    "region": 140,
+    "day": 163,
+    "on_time": 0.9634,
+    "minutes": 120.942,
+    "left": 0,
+    "paid": 54.916,
+    "overtime": 0.916
+   },
+   {
+    "region": 140,
+    "day": 167,
+    "on_time": 0.9184,
+    "minutes": 140.0398,
+    "left": 0,
+    "paid": 54.8337,
+    "overtime": 0.8337
+   },
+   {
+    "region": 140,
+    "day": 171,
+    "on_time": 0.9892,
+    "minutes": 123.9642,
+    "left": 1,
+    "paid": 54.5698,
+    "overtime": 0.5698
+   },
+   {
+    "region": 140,
+    "day": 175,
+    "on_time": 0.9231,
+    "minutes": 135.9806,
+    "left": 1,
+    "paid": 55.979,
+    "overtime": 1.979
+   },
+   {
+    "region": 140,
+    "day": 179,
+    "on_time": 1.0,
+    "minutes": 123.5497,
+    "left": 0,
+    "paid": 57.037,
+    "overtime": 3.037
+   },
+   {
+    "region": 140,
+    "day": 183,
+    "on_time": 0.9881,
+    "minutes": 114.6169,
+    "left": 0,
+    "paid": 54.7391,
+    "overtime": 0.7391
+   }
+  ],
+  "one": [
+   {
+    "region": 111,
+    "day": 147,
+    "on_time": 0.9876,
+    "minutes": 91.9378,
+    "left": 3,
+    "paid": 110.1574,
+    "overtime": 8.1574
+   },
+   {
+    "region": 111,
+    "day": 151,
+    "on_time": 0.9331,
+    "minutes": 89.8693,
+    "left": 16,
+    "paid": 102.9078,
+    "overtime": 0.9078
+   },
+   {
+    "region": 111,
+    "day": 155,
+    "on_time": 0.963,
+    "minutes": 90.8533,
+    "left": 7,
+    "paid": 104.2652,
+    "overtime": 2.2652
+   },
+   {
+    "region": 111,
+    "day": 159,
+    "on_time": 0.8583,
+    "minutes": 115.0881,
+    "left": 29,
+    "paid": 107.1253,
+    "overtime": 5.1253
+   },
+   {
+    "region": 111,
+    "day": 163,
+    "on_time": 0.9012,
+    "minutes": 130.4435,
+    "left": 19,
+    "paid": 105.8443,
+    "overtime": 3.8443
+   },
+   {
+    "region": 111,
+    "day": 167,
+    "on_time": 0.9622,
+    "minutes": 120.3529,
+    "left": 6,
+    "paid": 105.6857,
+    "overtime": 3.6857
+   },
+   {
+    "region": 111,
+    "day": 171,
+    "on_time": 0.922,
+    "minutes": 131.1796,
+    "left": 8,
+    "paid": 106.1159,
+    "overtime": 4.1159
+   },
+   {
+    "region": 111,
+    "day": 175,
+    "on_time": 0.9075,
+    "minutes": 116.6289,
+    "left": 16,
+    "paid": 104.8278,
+    "overtime": 2.8278
+   },
+   {
+    "region": 111,
+    "day": 179,
+    "on_time": 0.8,
+    "minutes": 106.2141,
+    "left": 64,
+    "paid": 122.0624,
+    "overtime": 20.0624
+   },
+   {
+    "region": 111,
+    "day": 183,
+    "on_time": 0.8721,
+    "minutes": 142.2417,
+    "left": 17,
+    "paid": 119.3932,
+    "overtime": 17.3932
+   },
+   {
+    "region": 86,
+    "day": 147,
+    "on_time": 0.9891,
+    "minutes": 101.1445,
+    "left": 1,
+    "paid": 75.1127,
+    "overtime": 3.1127
+   },
+   {
+    "region": 86,
+    "day": 151,
+    "on_time": 0.9855,
+    "minutes": 75.3228,
+    "left": 1,
+    "paid": 74.1047,
+    "overtime": 2.1047
+   },
+   {
+    "region": 86,
+    "day": 155,
+    "on_time": 0.9851,
+    "minutes": 87.9052,
+    "left": 1,
+    "paid": 72.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 159,
+    "on_time": 0.9894,
+    "minutes": 96.0655,
+    "left": 1,
+    "paid": 74.9449,
+    "overtime": 2.9449
+   },
+   {
+    "region": 86,
+    "day": 163,
+    "on_time": 0.9739,
+    "minutes": 109.3135,
+    "left": 3,
+    "paid": 77.8663,
+    "overtime": 5.8663
+   },
+   {
+    "region": 86,
+    "day": 167,
+    "on_time": 0.9091,
+    "minutes": 105.8284,
+    "left": 12,
+    "paid": 72.5475,
+    "overtime": 0.5475
+   },
+   {
+    "region": 86,
+    "day": 171,
+    "on_time": 0.9811,
+    "minutes": 110.4395,
+    "left": 0,
+    "paid": 74.937,
+    "overtime": 2.937
+   },
+   {
+    "region": 86,
+    "day": 175,
+    "on_time": 0.9718,
+    "minutes": 117.6941,
+    "left": 1,
+    "paid": 72.9991,
+    "overtime": 0.9991
+   },
+   {
+    "region": 86,
+    "day": 179,
+    "on_time": 0.878,
+    "minutes": 144.6987,
+    "left": 6,
+    "paid": 75.919,
+    "overtime": 3.919
+   },
+   {
+    "region": 86,
+    "day": 183,
+    "on_time": 0.9231,
+    "minutes": 91.1307,
+    "left": 8,
+    "paid": 72.9377,
+    "overtime": 0.9377
+   },
+   {
+    "region": 140,
+    "day": 147,
+    "on_time": 0.9457,
+    "minutes": 138.7848,
+    "left": 2,
+    "paid": 56.7388,
+    "overtime": 2.7388
+   },
+   {
+    "region": 140,
+    "day": 151,
+    "on_time": 0.9524,
+    "minutes": 126.0709,
+    "left": 4,
+    "paid": 55.5072,
+    "overtime": 1.5072
+   },
+   {
+    "region": 140,
+    "day": 155,
+    "on_time": 0.9899,
+    "minutes": 115.3151,
+    "left": 0,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 159,
+    "on_time": 0.9722,
+    "minutes": 148.4118,
+    "left": 1,
+    "paid": 54.7408,
+    "overtime": 0.7408
+   },
+   {
+    "region": 140,
+    "day": 163,
+    "on_time": 1.0,
+    "minutes": 120.2307,
+    "left": 0,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 167,
+    "on_time": 0.9796,
+    "minutes": 128.4443,
+    "left": 0,
+    "paid": 55.6813,
+    "overtime": 1.6813
+   },
+   {
+    "region": 140,
+    "day": 171,
+    "on_time": 0.9785,
+    "minutes": 120.8064,
+    "left": 1,
+    "paid": 55.0208,
+    "overtime": 1.0208
+   },
+   {
+    "region": 140,
+    "day": 175,
+    "on_time": 0.9145,
+    "minutes": 129.0637,
+    "left": 8,
+    "paid": 56.0586,
+    "overtime": 2.0586
+   },
+   {
+    "region": 140,
+    "day": 179,
+    "on_time": 0.9658,
+    "minutes": 117.2859,
+    "left": 4,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 183,
+    "on_time": 0.9048,
+    "minutes": 101.0606,
+    "left": 8,
+    "paid": 55.1085,
+    "overtime": 1.1085
+   }
+  ],
+  "late": [
+   {
+    "region": 111,
+    "day": 147,
+    "on_time": 0.9917,
+    "minutes": 94.1365,
+    "left": 1,
+    "paid": 107.0431,
+    "overtime": 5.0431
+   },
+   {
+    "region": 111,
+    "day": 151,
+    "on_time": 0.9456,
+    "minutes": 108.2348,
+    "left": 0,
+    "paid": 105.8113,
+    "overtime": 3.8113
+   },
+   {
+    "region": 111,
+    "day": 155,
+    "on_time": 0.9894,
+    "minutes": 96.5054,
+    "left": 0,
+    "paid": 102.5433,
+    "overtime": 0.5433
+   },
+   {
+    "region": 111,
+    "day": 159,
+    "on_time": 0.8858,
+    "minutes": 138.4329,
+    "left": 0,
+    "paid": 109.8393,
+    "overtime": 7.8393
+   },
+   {
+    "region": 111,
+    "day": 163,
+    "on_time": 0.9506,
+    "minutes": 141.091,
+    "left": 0,
+    "paid": 111.0299,
+    "overtime": 9.0299
+   },
+   {
+    "region": 111,
+    "day": 167,
+    "on_time": 0.9286,
+    "minutes": 127.9694,
+    "left": 1,
+    "paid": 108.5149,
+    "overtime": 6.5149
+   },
+   {
+    "region": 111,
+    "day": 171,
+    "on_time": 0.945,
+    "minutes": 137.6345,
+    "left": 0,
+    "paid": 106.1018,
+    "overtime": 4.1018
+   },
+   {
+    "region": 111,
+    "day": 175,
+    "on_time": 0.9644,
+    "minutes": 122.3258,
+    "left": 0,
+    "paid": 104.9139,
+    "overtime": 2.9139
+   },
+   {
+    "region": 111,
+    "day": 179,
+    "on_time": 0.8388,
+    "minutes": 170.6293,
+    "left": 0,
+    "paid": 131.9111,
+    "overtime": 29.9111
+   },
+   {
+    "region": 111,
+    "day": 183,
+    "on_time": 0.8552,
+    "minutes": 152.5968,
+    "left": 0,
+    "paid": 121.8221,
+    "overtime": 19.8221
+   },
+   {
+    "region": 86,
+    "day": 147,
+    "on_time": 1.0,
+    "minutes": 113.2159,
+    "left": 0,
+    "paid": 73.635,
+    "overtime": 1.635
+   },
+   {
+    "region": 86,
+    "day": 151,
+    "on_time": 0.9855,
+    "minutes": 76.9548,
+    "left": 1,
+    "paid": 73.1411,
+    "overtime": 1.1411
+   },
+   {
+    "region": 86,
+    "day": 155,
+    "on_time": 0.9851,
+    "minutes": 88.3758,
+    "left": 1,
+    "paid": 72.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 159,
+    "on_time": 1.0,
+    "minutes": 101.2339,
+    "left": 0,
+    "paid": 72.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 86,
+    "day": 163,
+    "on_time": 0.9913,
+    "minutes": 111.0533,
+    "left": 1,
+    "paid": 74.9434,
+    "overtime": 2.9434
+   },
+   {
+    "region": 86,
+    "day": 167,
+    "on_time": 1.0,
+    "minutes": 111.3622,
+    "left": 0,
+    "paid": 75.5865,
+    "overtime": 3.5865
+   },
+   {
+    "region": 86,
+    "day": 171,
+    "on_time": 1.0,
+    "minutes": 106.6522,
+    "left": 0,
+    "paid": 73.2516,
+    "overtime": 1.2516
+   },
+   {
+    "region": 86,
+    "day": 175,
+    "on_time": 0.9648,
+    "minutes": 124.3312,
+    "left": 0,
+    "paid": 72.2642,
+    "overtime": 0.2642
+   },
+   {
+    "region": 86,
+    "day": 179,
+    "on_time": 0.9317,
+    "minutes": 148.3562,
+    "left": 0,
+    "paid": 75.0146,
+    "overtime": 3.0146
+   },
+   {
+    "region": 86,
+    "day": 183,
+    "on_time": 1.0,
+    "minutes": 99.1211,
+    "left": 0,
+    "paid": 72.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 147,
+    "on_time": 0.876,
+    "minutes": 155.5516,
+    "left": 0,
+    "paid": 57.7295,
+    "overtime": 3.7295
+   },
+   {
+    "region": 140,
+    "day": 151,
+    "on_time": 0.9619,
+    "minutes": 132.8345,
+    "left": 0,
+    "paid": 56.2691,
+    "overtime": 2.2691
+   },
+   {
+    "region": 140,
+    "day": 155,
+    "on_time": 1.0,
+    "minutes": 125.8475,
+    "left": 0,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 159,
+    "on_time": 0.9259,
+    "minutes": 157.7977,
+    "left": 0,
+    "paid": 54.3828,
+    "overtime": 0.3828
+   },
+   {
+    "region": 140,
+    "day": 163,
+    "on_time": 1.0,
+    "minutes": 128.6102,
+    "left": 0,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 167,
+    "on_time": 0.9184,
+    "minutes": 140.0398,
+    "left": 0,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 171,
+    "on_time": 0.9892,
+    "minutes": 126.348,
+    "left": 1,
+    "paid": 54.0,
+    "overtime": 0.0
+   },
+   {
+    "region": 140,
+    "day": 175,
+    "on_time": 0.9658,
+    "minutes": 136.3782,
+    "left": 1,
+    "paid": 54.2914,
+    "overtime": 0.2914
+   },
+   {
+    "region": 140,
+    "day": 179,
+    "on_time": 0.9915,
+    "minutes": 124.4467,
+    "left": 0,
+    "paid": 54.2671,
+    "overtime": 0.2671
+   },
+   {
+    "region": 140,
+    "day": 183,
+    "on_time": 1.0,
+    "minutes": 113.8264,
+    "left": 0,
+    "paid": 54.7391,
+    "overtime": 0.7391
+   }
+  ],
+  "flat": [
+   {
+    "region": 111,
+    "day": 147,
+    "on_time": 0.8423,
+    "minutes": 143.5271,
+    "left": 1,
+    "paid": 136.0757,
+    "overtime": 28.0757
+   },
+   {
+    "region": 111,
+    "day": 151,
+    "on_time": 0.8159,
+    "minutes": 142.55,
+    "left": 0,
+    "paid": 126.2363,
+    "overtime": 18.2363
+   },
+   {
+    "region": 111,
+    "day": 155,
+    "on_time": 0.8783,
+    "minutes": 139.3376,
+    "left": 0,
+    "paid": 120.0445,
+    "overtime": 12.0445
+   },
+   {
+    "region": 111,
+    "day": 159,
+    "on_time": 0.7402,
+    "minutes": 161.1963,
+    "left": 0,
+    "paid": 135.7118,
+    "overtime": 27.7118
+   },
+   {
+    "region": 111,
+    "day": 163,
+    "on_time": 0.6132,
+    "minutes": 203.7064,
+    "left": 0,
+    "paid": 141.5771,
+    "overtime": 33.5771
+   },
+   {
+    "region": 111,
+    "day": 167,
+    "on_time": 0.6176,
+    "minutes": 199.5077,
+    "left": 1,
+    "paid": 140.8393,
+    "overtime": 32.8393
+   },
+   {
+    "region": 111,
+    "day": 171,
+    "on_time": 0.6422,
+    "minutes": 192.2074,
+    "left": 0,
+    "paid": 137.7231,
+    "overtime": 29.7231
+   },
+   {
+    "region": 111,
+    "day": 175,
+    "on_time": 0.6335,
+    "minutes": 189.5138,
+    "left": 0,
+    "paid": 137.7667,
+    "overtime": 29.7667
+   },
+   {
+    "region": 111,
+    "day": 179,
+    "on_time": 0.797,
+    "minutes": 143.282,
+    "left": 0,
+    "paid": 151.7382,
+    "overtime": 43.7382
+   },
+   {
+    "region": 111,
+    "day": 183,
+    "on_time": 0.5724,
+    "minutes": 209.1378,
+    "left": 0,
+    "paid": 151.6395,
+    "overtime": 43.6395
+   },
+   {
+    "region": 86,
+    "day": 147,
+    "on_time": 0.9022,
+    "minutes": 147.1483,
+    "left": 0,
+    "paid": 76.492,
+    "overtime": 4.492
+   },
+   {
+    "region": 86,
+    "day": 151,
+    "on_time": 0.971,
+    "minutes": 115.8532,
+    "left": 1,
+    "paid": 74.9733,
+    "overtime": 2.9733
+   },
+   {
+    "region": 86,
+    "day": 155,
+    "on_time": 0.9851,
+    "minutes": 123.8212,
+    "left": 1,
+    "paid": 74.2635,
+    "overtime": 2.2635
+   },
+   {
+    "region": 86,
+    "day": 159,
+    "on_time": 0.9681,
+    "minutes": 119.7645,
+    "left": 0,
+    "paid": 74.7038,
+    "overtime": 2.7038
+   },
+   {
+    "region": 86,
+    "day": 163,
+    "on_time": 0.9304,
+    "minutes": 140.7348,
+    "left": 1,
+    "paid": 74.8751,
+    "overtime": 2.8751
+   },
+   {
+    "region": 86,
+    "day": 167,
+    "on_time": 0.7727,
+    "minutes": 166.1202,
+    "left": 0,
+    "paid": 84.7022,
+    "overtime": 12.7022
+   },
+   {
+    "region": 86,
+    "day": 171,
+    "on_time": 0.8679,
+    "minutes": 152.4522,
+    "left": 0,
+    "paid": 76.5869,
+    "overtime": 4.5869
+   },
+   {
+    "region": 86,
+    "day": 175,
+    "on_time": 0.6901,
+    "minutes": 189.4587,
+    "left": 0,
+    "paid": 88.2009,
+    "overtime": 16.2009
+   },
+   {
+    "region": 86,
+    "day": 179,
+    "on_time": 0.478,
+    "minutes": 245.8353,
+    "left": 0,
+    "paid": 100.7144,
+    "overtime": 28.7144
+   },
+   {
+    "region": 86,
+    "day": 183,
+    "on_time": 0.9327,
+    "minutes": 136.5882,
+    "left": 0,
+    "paid": 72.9244,
+    "overtime": 0.9244
+   },
+   {
+    "region": 140,
+    "day": 147,
+    "on_time": 0.5271,
+    "minutes": 227.0925,
+    "left": 0,
+    "paid": 75.8693,
+    "overtime": 15.8693
+   },
+   {
+    "region": 140,
+    "day": 151,
+    "on_time": 0.7905,
+    "minutes": 178.6962,
+    "left": 0,
+    "paid": 69.9033,
+    "overtime": 9.9033
+   },
+   {
+    "region": 140,
+    "day": 155,
+    "on_time": 0.7576,
+    "minutes": 181.4701,
+    "left": 0,
+    "paid": 68.8021,
+    "overtime": 8.8021
+   },
+   {
+    "region": 140,
+    "day": 159,
+    "on_time": 0.5093,
+    "minutes": 225.0701,
+    "left": 0,
+    "paid": 73.0207,
+    "overtime": 13.0207
+   },
+   {
+    "region": 140,
+    "day": 163,
+    "on_time": 0.8659,
+    "minutes": 169.1454,
+    "left": 0,
+    "paid": 62.0515,
+    "overtime": 2.0515
+   },
+   {
+    "region": 140,
+    "day": 167,
+    "on_time": 0.7143,
+    "minutes": 192.0193,
+    "left": 0,
+    "paid": 67.3893,
+    "overtime": 7.3893
+   },
+   {
+    "region": 140,
+    "day": 171,
+    "on_time": 0.7742,
+    "minutes": 165.4328,
+    "left": 1,
+    "paid": 64.6827,
+    "overtime": 4.6827
+   },
+   {
+    "region": 140,
+    "day": 175,
+    "on_time": 0.7179,
+    "minutes": 180.4857,
+    "left": 1,
+    "paid": 66.4511,
+    "overtime": 6.4511
+   },
+   {
+    "region": 140,
+    "day": 179,
+    "on_time": 0.7265,
+    "minutes": 188.8733,
+    "left": 0,
+    "paid": 71.1612,
+    "overtime": 11.1612
+   },
+   {
+    "region": 140,
+    "day": 183,
+    "on_time": 0.8929,
+    "minutes": 144.4268,
+    "left": 0,
+    "paid": 60.9388,
+    "overtime": 0.9388
+   }
+  ]
+ },
+ "all": {
+  "planned": {
+   "on_time": 0.9514,
+   "minutes": 125.2389,
+   "paid": 78.3221,
+   "left": 0.2333,
+   "overtime": 4.3221
+  },
+  "one": {
+   "on_time": 0.9432,
+   "minutes": 113.9942,
+   "paid": 79.4203,
+   "left": 8.2333,
+   "overtime": 3.4203
+  },
+  "late": {
+   "on_time": 0.9594,
+   "minutes": 123.7298,
+   "paid": 79.7015,
+   "left": 0.2333,
+   "overtime": 3.7015
+  },
+  "flat": {
+   "on_time": 0.7642,
+   "minutes": 170.4818,
+   "paid": 95.2686,
+   "left": 0.2333,
+   "overtime": 15.2686
+  }
+ },
+ "difference": {
+  "on_time": {
+   "mean": 0.1872,
+   "interval": [
+    0.1474,
+    0.2253
+   ]
+  },
+  "minutes": {
+   "mean": -45.2429,
+   "interval": [
+    -51.1173,
+    -39.1829
+   ]
+  },
+  "paid": {
+   "mean": -16.9465,
+   "interval": [
+    -21.0651,
+    -12.9313
+   ]
+  },
+  "left": {
+   "mean": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "difference_one": {
+  "on_time": {
+   "mean": 0.0082,
+   "interval": [
+    -0.0134,
+    0.028
+   ]
+  },
+  "minutes": {
+   "mean": 11.2447,
+   "interval": [
+    8.8186,
+    13.9236
+   ]
+  },
+  "paid": {
+   "mean": -1.0982,
+   "interval": [
+    -2.3256,
+    0.1721
+   ]
+  },
+  "left": {
+   "mean": -8.0,
+   "interval": [
+    -13.0333,
+    -4.1333
+   ]
+  }
+ },
+ "difference_late": {
+  "on_time": {
+   "mean": -0.008,
+   "interval": [
+    -0.0286,
+    0.0084
+   ]
+  },
+  "minutes": {
+   "mean": 1.5091,
+   "interval": [
+    -2.5337,
+    5.2725
+   ]
+  },
+  "paid": {
+   "mean": -1.3794,
+   "interval": [
+    -2.6873,
+    0.0138
+   ]
+  },
+  "left": {
+   "mean": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "wrong": 0
+}

@@ -1,0 +1,237 @@
+{
+ "nearby km=0.05 days=7 minutes=30": {
+  "mae": 81.5208,
+  "within30": 0.3688,
+  "seconds": 1.4515
+ },
+ "nearby km=0.05 days=7 minutes=60": {
+  "mae": 81.4822,
+  "within30": 0.3596,
+  "seconds": 1.234
+ },
+ "nearby km=0.05 days=7 minutes=120": {
+  "mae": 82.1478,
+  "within30": 0.354,
+  "seconds": 1.67
+ },
+ "nearby km=0.05 days=14 minutes=30": {
+  "mae": 80.4783,
+  "within30": 0.3714,
+  "seconds": 2.2845
+ },
+ "nearby km=0.05 days=14 minutes=60": {
+  "mae": 80.3531,
+  "within30": 0.3658,
+  "seconds": 1.795
+ },
+ "nearby km=0.05 days=14 minutes=120": {
+  "mae": 81.1015,
+  "within30": 0.3579,
+  "seconds": 0.9597
+ },
+ "nearby km=0.05 days=28 minutes=30": {
+  "mae": 80.1145,
+  "within30": 0.3727,
+  "seconds": 1.4376
+ },
+ "nearby km=0.05 days=28 minutes=60": {
+  "mae": 80.1983,
+  "within30": 0.3662,
+  "seconds": 1.3838
+ },
+ "nearby km=0.05 days=28 minutes=120": {
+  "mae": 80.79,
+  "within30": 0.3572,
+  "seconds": 1.3329
+ },
+ "nearby km=0.15 days=7 minutes=30": {
+  "mae": 77.2303,
+  "within30": 0.3776,
+  "seconds": 2.5533
+ },
+ "nearby km=0.15 days=7 minutes=60": {
+  "mae": 77.3947,
+  "within30": 0.3673,
+  "seconds": 1.6477
+ },
+ "nearby km=0.15 days=7 minutes=120": {
+  "mae": 78.2035,
+  "within30": 0.3589,
+  "seconds": 1.9552
+ },
+ "nearby km=0.15 days=14 minutes=30": {
+  "mae": 76.5941,
+  "within30": 0.3802,
+  "seconds": 1.5474
+ },
+ "nearby km=0.15 days=14 minutes=60": {
+  "mae": 76.9447,
+  "within30": 0.3711,
+  "seconds": 1.3832
+ },
+ "nearby km=0.15 days=14 minutes=120": {
+  "mae": 77.9626,
+  "within30": 0.3615,
+  "seconds": 1.3283
+ },
+ "nearby km=0.15 days=28 minutes=30": {
+  "mae": 76.5228,
+  "within30": 0.3808,
+  "seconds": 1.3412
+ },
+ "nearby km=0.15 days=28 minutes=60": {
+  "mae": 77.0802,
+  "within30": 0.3714,
+  "seconds": 1.1423
+ },
+ "nearby km=0.15 days=28 minutes=120": {
+  "mae": 78.1426,
+  "within30": 0.3618,
+  "seconds": 0.9632
+ },
+ "nearby km=0.4 days=7 minutes=30": {
+  "mae": 78.5977,
+  "within30": 0.3476,
+  "seconds": 0.9343
+ },
+ "nearby km=0.4 days=7 minutes=60": {
+  "mae": 78.985,
+  "within30": 0.3393,
+  "seconds": 1.0556
+ },
+ "nearby km=0.4 days=7 minutes=120": {
+  "mae": 79.9804,
+  "within30": 0.332,
+  "seconds": 0.959
+ },
+ "nearby km=0.4 days=14 minutes=30": {
+  "mae": 78.2302,
+  "within30": 0.3475,
+  "seconds": 0.9425
+ },
+ "nearby km=0.4 days=14 minutes=60": {
+  "mae": 78.9029,
+  "within30": 0.3388,
+  "seconds": 0.9293
+ },
+ "nearby km=0.4 days=14 minutes=120": {
+  "mae": 80.0669,
+  "within30": 0.3309,
+  "seconds": 0.9463
+ },
+ "nearby km=0.4 days=28 minutes=30": {
+  "mae": 78.4149,
+  "within30": 0.3464,
+  "seconds": 0.9801
+ },
+ "nearby km=0.4 days=28 minutes=60": {
+  "mae": 79.1829,
+  "within30": 0.3377,
+  "seconds": 0.9447
+ },
+ "nearby km=0.4 days=28 minutes=120": {
+  "mae": 80.4669,
+  "within30": 0.3302,
+  "seconds": 1.0132
+ },
+ "table region hour": {
+  "mae": 119.9351,
+  "within30": 0.1721,
+  "seconds": 0.0469
+ },
+ "table courier hour": {
+  "mae": 114.8761,
+  "within30": 0.1799,
+  "seconds": 0.065
+ },
+ "habit": {
+  "mae": 88.1736,
+  "within30": 0.2866,
+  "seconds": 0.1619
+ },
+ "linear shrink=1 rounds=0": {
+  "mae": 81.6036,
+  "within30": 0.2612,
+  "seconds": 0.5172
+ },
+ "linear shrink=1 rounds=30": {
+  "mae": 75.7408,
+  "within30": 0.3493,
+  "seconds": 2.7611
+ },
+ "linear shrink=100 rounds=0": {
+  "mae": 81.6003,
+  "within30": 0.2609,
+  "seconds": 0.4039
+ },
+ "linear shrink=100 rounds=30": {
+  "mae": 75.7047,
+  "within30": 0.3484,
+  "seconds": 2.9082
+ },
+ "linear shrink=10000 rounds=0": {
+  "mae": 82.4317,
+  "within30": 0.2541,
+  "seconds": 0.3449
+ },
+ "linear shrink=10000 rounds=30": {
+  "mae": 80.8278,
+  "within30": 0.2971,
+  "seconds": 2.6926
+ },
+ "trees leaves=31 least=50": {
+  "mae": 73.8062,
+  "within30": 0.3708,
+  "seconds": 7.8755
+ },
+ "trees leaves=31 least=300": {
+  "mae": 73.3998,
+  "within30": 0.3727,
+  "seconds": 11.5606
+ },
+ "trees leaves=127 least=50": {
+  "mae": 73.5388,
+  "within30": 0.3681,
+  "seconds": 12.2673
+ },
+ "trees leaves=127 least=300": {
+  "mae": 73.3367,
+  "within30": 0.3719,
+  "seconds": 13.7703
+ },
+ "trees leaves=255 least=50": {
+  "mae": 73.2835,
+  "within30": 0.3682,
+  "seconds": 10.769
+ },
+ "trees leaves=255 least=300": {
+  "mae": 73.2875,
+  "within30": 0.3706,
+  "seconds": 14.7072
+ },
+ "network hidden=64,32 courier=8 rate=0.002 drop=0.1": {
+  "mae": 73.4177,
+  "within30": 0.3655,
+  "seconds": 46.1589
+ },
+ "network hidden=128,64 courier=8 rate=0.002 drop=0.1": {
+  "mae": 73.5092,
+  "within30": 0.367,
+  "seconds": 45.9473
+ },
+ "network hidden=128,64 courier=16 rate=0.001 drop=0.2": {
+  "mae": 73.2047,
+  "within30": 0.3678,
+  "seconds": 53.9305
+ },
+ "network hidden=64,32 courier=16 rate=0.005 drop=0.1": {
+  "mae": 73.2493,
+  "within30": 0.3757,
+  "seconds": 55.0422
+ },
+ "network hidden=256,64 courier=16 rate=0.001 drop=0.3": {
+  "mae": 73.0482,
+  "within30": 0.3799,
+  "seconds": 103.3756
+ }
+}

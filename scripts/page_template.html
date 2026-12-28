@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>末端配送：派单路线和送达预估</title>
+<style>
+:root{color-scheme:light;--page:#f6f6f4;--surface:#fff;--ink:#191919;--ink2:#5c5c5c;--line:#dcdcd8;--grid:#ececea;
+--main:#257de0;--late:#f47230;--quiet:#b9b9b4}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111;--surface:#191919;--ink:#efefef;--ink2:#a6a6a6;
+--line:#3a3a38;--grid:#2a2a29;--main:#338ced;--late:#e76624;--quiet:#62625e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;line-height:1.3;margin:8px 0}
+h2{font-size:20px;margin:0 0 4px}
+h3{font-size:16px;margin:0}
+p{margin:6px 0}
+.note{color:var(--ink2);font-size:14px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:18px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:12px 0}
+label{font-size:14px;color:var(--ink2);display:flex;flex-direction:column;gap:3px}
+select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:7px 10px;min-height:40px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.three{grid-template-columns:1fr}}
+.three svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ink2);margin:8px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.legend i.ln{height:3px;width:20px;border-radius:2px;vertical-align:4px}
+.legend i.sq{border-radius:2px;background:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--ink2);font-size:14px}
+@media (max-width:600px){th,td{padding:6px 4px;font-size:13px}}
+.wide{overflow-x:auto}
+.chart svg{display:block;width:100%}
+text{fill:var(--ink2);font-size:12px}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--surface);font-size:13px;line-height:1.5;padding:6px 9px;border-radius:6px;max-width:240px;display:none}
+a{color:inherit;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>末端配送：派单路线和送达预估</h1>
+<p>上半部分是仿真：三天合成的单子，看三种派法分别把包裹给了谁、怎么走。下半部分是预估：用真实记录检查「多久能送到」猜得准不准。</p>
+<p class="note">所有结果事先算好，页面不联网，也不现场计算。图上的地址和接单时间是随机生成的，不是真实包裹；只有表里最后一列是用真实的单量和地址算的。</p>
+
+<section>
+<h2>一、同一批包裹，三种派法</h2>
+<div class="controls">
+<label>哪一天<select id="day"></select></label>
+<label>哪个时段<select id="slot"></select></label>
+<label>看哪个快递员<select id="who"></select></label>
+</div>
+<p id="story"></p>
+<div class="legend"><span><i class="sq"></i>站点</span><span><i style="background:var(--main)"></i>这个时段送的件，4 小时内送到</span><span><i style="background:var(--late)"></i>这个时段送的件，超过 4 小时</span><span><i class="ln" style="background:var(--main)"></i>选中的人这个时段走的路</span><span><i class="ln" style="background:var(--quiet)"></i>其他人</span></div>
+<div class="three" id="maps"></div>
+<div class="wide" id="cmp" style="margin-top:12px"></div>
+<p class="note">图上画的是这个时段里出发去送的件。前两列算的是这个时段接的件，不管什么时候送到。行程是直线距离乘绕路系数。三天是用随机种子 1、2、3 合成的，没有挑过。单独一天有偶然，好坏要看最后一列。</p>
+</section>
+
+<section>
+<h2>二、预估时间和真实时间差多少</h2>
+<div class="controls"><label>预估方法<select id="method"></select></label></div>
+<p id="about"></p>
+<div class="chart" id="hist"></div>
+<p class="note">横轴是预估减真实，单位分钟。左边是猜短了（比预估晚到），右边是猜长了。两头各包括更远的。</p>
+<div class="wide" id="slots"></div>
+<p class="note" id="where"></p>
+</section>
+
+<section>
+<h2>数据来源</h2>
+<p class="note">派送记录：<a href="https://huggingface.co/datasets/Cainiao-AI/LaDe-D">LaDe-D</a>，论文 LaDe: The First Comprehensive Last-mile Delivery Dataset from Industry，<a href="https://arxiv.org/abs/2306.10675">arXiv 2306.10675</a>。数据集页面写的许可是 Apache-2.0，论文写的是 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>；这里按更严的后一种对待，只用于学习。本页不含任何一条原始记录：下半部分和表里最后一列是算出来的汇总，图上的三天是合成的。</p>
+<p class="note">作者 Wenjie Luo，个人学习项目，用 AI 编程工具完成。</p>
+</section>
+<div id="tip"></div>
+</main>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+const pct=v=>(v*100).toFixed(1)+'%',clock=m=>Math.floor(m/60)+':'+String(Math.round(m)%60).padStart(2,'0');
+function tip(ev,text){const t=$('tip');t.textContent=text;t.style.display='block';const w=t.offsetWidth;t.style.left=Math.max(4,Math.min(innerWidth-w-8,ev.clientX+12))+'px';t.style.top=(ev.clientY+14)+'px'}
+const hide=()=>$('tip').style.display='none';
+function hover(e,text){e.addEventListener('pointermove',ev=>tip(ev,text));e.addEventListener('pointerleave',hide)}
+function options(id,list){$(id).innerHTML='';list.forEach((t,i)=>{const o=document.createElement('option');o.value=i;o.textContent=t;$(id).appendChild(o)})}
+function table(box,head,rows){const t=document.createElement('table');const add=(tag,cells)=>{const r=t.insertRow();cells.forEach(c=>{const x=document.createElement(tag);x.textContent=c;r.appendChild(x)})};add('th',head);rows.forEach(r=>add('td',r));$(box).replaceChildren(t)}
+const R=D.routes;
+options('day',R.examples.map((e,i)=>`合成的第 ${i+1} 天：${e.t.length} 件，${e.couriers} 个人`));
+options('slot',R.slots.map(s=>`${s[0]/60} 点到 ${s[1]/60} 点`));
+function people(){options('who',['所有人',...Array.from({length:R.examples[$('day').value].couriers},(_,k)=>`第 ${k+1} 个人`)]);$('who').value=1}
+function draw(){
+  const ex=R.examples[$('day').value],[lo,hi]=R.slots[$('slot').value],who=+$('who').value-1,si=+$('slot').value;
+  const seen=R.rules.flatMap(n=>ex.rules[n].log.flat().filter(v=>v[0]>=0&&v[1]>=lo&&v[1]<hi).map(v=>ex.xy[v[0]]));
+  const xs=seen.map(p=>p[0]).concat(0),ys=seen.map(p=>p[1]).concat(0);
+  const q=(v,f)=>[...v].sort((a,b)=>a-b)[Math.floor(f*(v.length-1))];
+  const x0=Math.min(0,q(xs,.02)),x1=Math.max(0,q(xs,.98)),y0=Math.min(0,q(ys,.02)),y1=Math.max(0,q(ys,.98)),span=Math.max(x1-x0,y1-y0)*1.15+.4;
+  const cx=(x0+x1)/2,cy=(y0+y1)/2,S=320,X=v=>S/2+(v-cx)*S/span,Y=v=>S/2-(v-cy)*S/span;
+  const maps=$('maps');maps.textContent='';const rows=[];
+  $('story').textContent=`${lo/60} 点到 ${hi/60} 点新接 ${ex.t.filter(t=>t>=lo&&t<hi).length} 件。三种派法的包裹、人数、每件要停多久都一样，差别只在派给谁、按什么顺序送。`;
+  R.rules.forEach(rule=>{
+    const r=ex.rules[rule],box=document.createElement('div');const h=document.createElement('h3');h.textContent=D.names[rule];box.appendChild(h);
+    const svg=el('svg',{viewBox:`0 0 ${S} ${S}`,role:'img','aria-label':D.names[rule]+'的路线'},box);
+    const step=span>16?5:span>7?2:span>3?1:.5;el('line',{x1:12,x2:12+step*S/span,y1:S-12,y2:S-12,stroke:'var(--ink2)','stroke-width':2},svg);el('text',{x:12,y:S-18},svg).textContent=step+' 公里';
+    const place=s=>s<0?[0,0]:ex.xy[s];
+    const order=r.log.map((_,k)=>k).sort((a,b)=>(a===who)-(b===who));
+    order.forEach(k=>{let pos=[0,0],pts=[],on=who<0||k===who;const flush=()=>{if(pts.length>1)el('polyline',{points:pts.map(p=>X(p[0])+','+Y(p[1])).join(' '),fill:'none',stroke:k===who?'var(--main)':'var(--quiet)','stroke-width':k===who?2:1,'stroke-linejoin':'round',opacity:on?1:.55},svg);pts=[]};
+      r.log[k].forEach(([s,leave])=>{const to=place(s);if(leave>=lo&&leave<hi){if(!pts.length)pts.push(pos);pts.push(to)}else flush();pos=to});flush()});
+    order.forEach(k=>r.log[k].forEach(([s,leave,done])=>{if(s<0||leave<lo||leave>=hi)return;const p=place(s),late=done-ex.t[s]>R.promise,on=who<0||k===who;
+      const c=el('circle',{cx:X(p[0]),cy:Y(p[1]),r:on?4.5:3,fill:late?'var(--late)':'var(--main)',stroke:'var(--surface)','stroke-width':1,opacity:on?1:.35},svg);
+      hover(c,`第 ${k+1} 个人，${clock(ex.t[s])} 接单，${clock(done)} 送到，用了 ${Math.round(done-ex.t[s])} 分钟`)}));
+    const st=el('rect',{x:X(0)-5,y:Y(0)-5,width:10,height:10,rx:2,fill:'var(--ink)',stroke:'var(--surface)','stroke-width':2},svg);hover(st,'站点');
+    maps.appendChild(box);const a=r.slots[si],b=r.day;
+    rows.push([D.names[rule],pct(a.on_time),a.minutes.toFixed(0),a.km.toFixed(1),pct(b.on_time),b.minutes.toFixed(0),b.km.toFixed(1),pct(D.mean[rule])])});
+  table('cmp',['派法','这时段接的件，准时率','平均用时（分钟）','这时段每人行程（公里）','这一天准时率','平均用时','每人行程',`真实单量，${D.days} 个区域日平均准时率`],rows);
+}
+const M=Object.keys(D.eta);
+options('method',M.map(m=>D.eta[m].name));$('method').value=M.indexOf('network');
+function guess(){
+  const e=D.eta[M[$('method').value]],box=$('hist');box.textContent='';
+  $('about').textContent=`最终检验段 ${D.parcels} 件（小网络和梯度提升树只画第 1 个随机种子）：平均差 ${e.mae.toFixed(1)} 分钟，差在 30 分钟以内的占 ${pct(e.within30)}。它给出的 90% 区间，实际盖住了 ${pct(e.cover)}，平均宽 ${e.width.toFixed(0)} 分钟。`;
+  const W=Math.max(300,box.clientWidth),H=230,L=44,B=26,n=e.share.length,top=Math.max(...M.flatMap(m=>D.eta[m].share))*1.08,bw=(W-L-20)/n,y=v=>H-B-(H-B-10)*v/top;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img','aria-label':'预估误差的分布'},box);
+  for(let v=0;v<top;v+=.05){el('line',{x1:L,x2:W-20,y1:y(v),y2:y(v),stroke:v?'var(--grid)':'var(--line)'},svg);el('text',{x:L-6,y:y(v)+4,'text-anchor':'end'},svg).textContent=Math.round(v*100)+'%'}
+  e.share.forEach((v,i)=>{const from=D.bins[i],x=L+i*bw;const end=i===0?'比真实短 270 分钟以上':i===n-1?'比真实长 270 分钟以上':from<0?`比真实短 ${-from-30} 到 ${-from} 分钟`:`比真实长 ${from} 到 ${from+30} 分钟`;
+    const hh=H-B-y(v),r=Math.min(4,hh);el('path',{d:`M${x+1},${H-B}v${-(hh-r)}q0,${-r} ${r},${-r}h${bw-2-2*r}q${r},0 ${r},${r}v${hh-r}z`,fill:'var(--main)'},svg);
+    hover(el('rect',{x,y:8,width:bw,height:H-B-8,fill:'transparent'},svg),`预估${end}：${pct(v)}`)});
+  D.bins.concat(300).forEach((b,i)=>{if(b%(W<600?120:60)===0)el('text',{x:L+i*bw,y:H-8,'text-anchor':'middle'},svg).textContent=b>0?'+'+b:b});
+  table('slots',['接单时段','件数','平均差（分钟）','差在 30 分钟内','90% 区间盖住'],Object.entries(e.slot).map(([k,v])=>[k,v.n,v.mae.toFixed(1),pct(v.within30),pct(v.cover)]));
+  const s=Object.entries(e.slot).sort((a,b)=>b[1].mae-a[1].mae);$('where').textContent=`最难猜的是 ${s[0][0]}接的件，平均差 ${s[0][1].mae.toFixed(1)} 分钟；最好猜的是 ${s[s.length-1][0]}，平均差 ${s[s.length-1][1].mae.toFixed(1)} 分钟。`;
+}
+$('day').addEventListener('change',()=>{people();draw()});['slot','who'].forEach(i=>$(i).addEventListener('change',draw));$('method').addEventListener('change',guess);
+let last=innerWidth;addEventListener('resize',()=>{if(innerWidth!==last){last=innerWidth;guess()}});
+people();$('slot').value=1;draw();guess();
+</script>
+</body>
+</html>

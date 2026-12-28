@@ -1,0 +1,68 @@
+{
+ "yt": {
+  "parcels": 206431,
+  "couriers": 205,
+  "regions": 17,
+  "days": 184,
+  "same_day_share": 0.9837,
+  "not_after_accept": 369,
+  "minutes": {
+   "p10": 62.0,
+   "p25": 113.0,
+   "p50": 205.0,
+   "p75": 337.0,
+   "p90": 478.0
+  },
+  "smallest_gap_between_deliveries": 5.0,
+  "split": {
+   "train": {
+    "parcels": 119577,
+    "same_day": 117871,
+    "days": 109
+   },
+   "tune": {
+    "parcels": 42683,
+    "same_day": 41885,
+    "days": 37
+   },
+   "final": {
+    "parcels": 44171,
+    "same_day": 43319,
+    "days": 38
+   }
+  }
+ },
+ "jl": {
+  "parcels": 31415,
+  "couriers": 57,
+  "regions": 4,
+  "days": 163,
+  "same_day_share": 0.9978,
+  "not_after_accept": 50,
+  "minutes": {
+   "p10": 54.0,
+   "p25": 99.0,
+   "p50": 175.0,
+   "p75": 276.0,
+   "p90": 387.0
+  },
+  "smallest_gap_between_deliveries": 5.0,
+  "split": {
+   "train": {
+    "parcels": 19125,
+    "same_day": 19073,
+    "days": 96
+   },
+   "tune": {
+    "parcels": 9524,
+    "same_day": 9511,
+    "days": 37
+   },
+   "final": {
+    "parcels": 2766,
+    "same_day": 2762,
+    "days": 30
+   }
+  }
+ }
+}

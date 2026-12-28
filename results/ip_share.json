@@ -1,0 +1,14 @@
+{
+ "decisions": 609,
+ "by_programme": 182,
+ "one_parcel": 90,
+ "on_time": 0.8789,
+ "on_time_quick_only": 0.8782,
+ "difference": {
+  "mean": 0.0008,
+  "interval": [
+   -0.0007,
+   0.0028
+  ]
+ }
+}

@@ -1,0 +1,940 @@
+{
+ "promise": 240.0,
+ "region_days": 30,
+ "best_at_once": "cheapest",
+ "best_together": "together again",
+ "cases": {
+  "base": {
+   "table": {
+    "recorded": {
+     "on_time": 0.7092,
+     "minutes": 189.0424,
+     "p90": 346.2983,
+     "km": 44.8812,
+     "busy_sd": 144.1277,
+     "busy": 327.7404
+    },
+    "fewest": {
+     "on_time": 0.767,
+     "minutes": 174.123,
+     "p90": 290.1476,
+     "km": 106.8392,
+     "busy_sd": 47.3252,
+     "busy": 495.8642
+    },
+    "recorded in order": {
+     "on_time": 0.6134,
+     "minutes": 224.7696,
+     "p90": 414.7082,
+     "km": 62.5796,
+     "busy_sd": 171.3193,
+     "busy": 372.8325
+    },
+    "fewest in order": {
+     "on_time": 0.5245,
+     "minutes": 243.4772,
+     "p90": 397.8472,
+     "km": 142.2497,
+     "busy_sd": 48.4071,
+     "busy": 584.602
+    },
+    "nearest": {
+     "on_time": 0.7669,
+     "minutes": 171.035,
+     "p90": 287.5227,
+     "km": 92.6399,
+     "busy_sd": 76.4316,
+     "busy": 457.1077
+    },
+    "same_way": {
+     "on_time": 0.8059,
+     "minutes": 160.9365,
+     "p90": 267.8394,
+     "km": 80.3272,
+     "busy_sd": 80.9817,
+     "busy": 424.7798
+    },
+    "soonest": {
+     "on_time": 0.8305,
+     "minutes": 153.9712,
+     "p90": 262.2938,
+     "km": 73.0922,
+     "busy_sd": 60.152,
+     "busy": 405.1032
+    },
+    "cheapest": {
+     "on_time": 0.848,
+     "minutes": 149.9941,
+     "p90": 252.0832,
+     "km": 57.6949,
+     "busy_sd": 76.7188,
+     "busy": 362.5702
+    },
+    "together": {
+     "on_time": 0.8748,
+     "minutes": 147.4622,
+     "p90": 243.855,
+     "km": 56.1998,
+     "busy_sd": 75.5885,
+     "busy": 361.4588
+    },
+    "together again": {
+     "on_time": 0.8789,
+     "minutes": 146.2871,
+     "p90": 235.2444,
+     "km": 57.3212,
+     "busy_sd": 68.8658,
+     "busy": 364.9763
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0309,
+      "interval": [
+       0.0143,
+       0.0477
+      ]
+     },
+     "minutes": {
+      "mean": -3.707,
+      "interval": [
+       -6.0548,
+       -1.4832
+      ]
+     },
+     "km": {
+      "mean": -0.3737,
+      "interval": [
+       -2.1233,
+       1.356
+      ]
+     },
+     "days_better": 20
+    },
+    "together": {
+     "on_time": {
+      "mean": 0.0041,
+      "interval": [
+       -0.0052,
+       0.0139
+      ]
+     },
+     "minutes": {
+      "mean": -1.1751,
+      "interval": [
+       -2.702,
+       0.3596
+      ]
+     },
+     "km": {
+      "mean": 1.1214,
+      "interval": [
+       -0.3661,
+       2.6615
+      ]
+     },
+     "days_better": 20
+    }
+   }
+  },
+  "low": {
+   "table": {
+    "recorded": {
+     "on_time": 0.7051,
+     "minutes": 189.5395,
+     "p90": 345.9145,
+     "km": 44.8402,
+     "busy_sd": 143.7715,
+     "busy": 327.5987
+    },
+    "fewest": {
+     "on_time": 0.7606,
+     "minutes": 174.0311,
+     "p90": 288.5648,
+     "km": 106.9429,
+     "busy_sd": 48.1044,
+     "busy": 496.0011
+    },
+    "recorded in order": {
+     "on_time": 0.6134,
+     "minutes": 224.7696,
+     "p90": 414.7082,
+     "km": 62.5796,
+     "busy_sd": 171.3193,
+     "busy": 372.8325
+    },
+    "fewest in order": {
+     "on_time": 0.5245,
+     "minutes": 243.4772,
+     "p90": 397.8472,
+     "km": 142.2497,
+     "busy_sd": 48.4071,
+     "busy": 584.602
+    },
+    "nearest": {
+     "on_time": 0.7683,
+     "minutes": 171.0151,
+     "p90": 288.6067,
+     "km": 92.9307,
+     "busy_sd": 78.4091,
+     "busy": 457.8642
+    },
+    "same_way": {
+     "on_time": 0.8062,
+     "minutes": 160.6818,
+     "p90": 268.9211,
+     "km": 79.9619,
+     "busy_sd": 86.3376,
+     "busy": 423.6974
+    },
+    "soonest": {
+     "on_time": 0.8309,
+     "minutes": 153.9853,
+     "p90": 262.0517,
+     "km": 71.6304,
+     "busy_sd": 62.8062,
+     "busy": 401.0324
+    },
+    "cheapest": {
+     "on_time": 0.8479,
+     "minutes": 151.2647,
+     "p90": 253.289,
+     "km": 57.6852,
+     "busy_sd": 78.4107,
+     "busy": 362.4193
+    },
+    "together": {
+     "on_time": 0.8757,
+     "minutes": 147.1939,
+     "p90": 240.0123,
+     "km": 55.8601,
+     "busy_sd": 73.1388,
+     "busy": 360.4594
+    },
+    "together again": {
+     "on_time": 0.8757,
+     "minutes": 145.2003,
+     "p90": 238.3294,
+     "km": 54.9626,
+     "busy_sd": 67.9437,
+     "busy": 358.4002
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0277,
+      "interval": [
+       0.0114,
+       0.0451
+      ]
+     },
+     "minutes": {
+      "mean": -6.0643,
+      "interval": [
+       -8.3394,
+       -3.8112
+      ]
+     },
+     "km": {
+      "mean": -2.7227,
+      "interval": [
+       -4.0571,
+       -1.3631
+      ]
+     },
+     "days_better": 24
+    },
+    "together": {
+     "on_time": {
+      "mean": -0.0,
+      "interval": [
+       -0.0099,
+       0.0111
+      ]
+     },
+     "minutes": {
+      "mean": -1.9935,
+      "interval": [
+       -3.431,
+       -0.6785
+      ]
+     },
+     "km": {
+      "mean": -0.8975,
+      "interval": [
+       -2.2797,
+       0.5096
+      ]
+     },
+     "days_better": 21
+    }
+   }
+  },
+  "high": {
+   "table": {
+    "recorded": {
+     "on_time": 0.709,
+     "minutes": 189.2892,
+     "p90": 346.5038,
+     "km": 45.0843,
+     "busy_sd": 144.5657,
+     "busy": 328.2663
+    },
+    "fewest": {
+     "on_time": 0.7691,
+     "minutes": 174.1653,
+     "p90": 291.6266,
+     "km": 106.8224,
+     "busy_sd": 48.7604,
+     "busy": 495.6999
+    },
+    "recorded in order": {
+     "on_time": 0.6134,
+     "minutes": 224.7696,
+     "p90": 414.7082,
+     "km": 62.5796,
+     "busy_sd": 171.3193,
+     "busy": 372.8325
+    },
+    "fewest in order": {
+     "on_time": 0.5245,
+     "minutes": 243.4772,
+     "p90": 397.8472,
+     "km": 142.2497,
+     "busy_sd": 48.4071,
+     "busy": 584.602
+    },
+    "nearest": {
+     "on_time": 0.7746,
+     "minutes": 170.5141,
+     "p90": 284.6607,
+     "km": 91.7807,
+     "busy_sd": 74.7418,
+     "busy": 454.8316
+    },
+    "same_way": {
+     "on_time": 0.8127,
+     "minutes": 160.901,
+     "p90": 266.3383,
+     "km": 79.77,
+     "busy_sd": 83.2612,
+     "busy": 423.2879
+    },
+    "soonest": {
+     "on_time": 0.8402,
+     "minutes": 154.0582,
+     "p90": 261.8997,
+     "km": 72.6411,
+     "busy_sd": 61.9168,
+     "busy": 403.9658
+    },
+    "cheapest": {
+     "on_time": 0.849,
+     "minutes": 149.9457,
+     "p90": 251.053,
+     "km": 57.6075,
+     "busy_sd": 78.138,
+     "busy": 362.3368
+    },
+    "together": {
+     "on_time": 0.8737,
+     "minutes": 147.4313,
+     "p90": 244.207,
+     "km": 56.2792,
+     "busy_sd": 75.2011,
+     "busy": 361.6996
+    },
+    "together again": {
+     "on_time": 0.8979,
+     "minutes": 146.1356,
+     "p90": 232.3417,
+     "km": 57.7679,
+     "busy_sd": 68.9855,
+     "busy": 366.2863
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0489,
+      "interval": [
+       0.0339,
+       0.0652
+      ]
+     },
+     "minutes": {
+      "mean": -3.8101,
+      "interval": [
+       -6.132,
+       -1.51
+      ]
+     },
+     "km": {
+      "mean": 0.1604,
+      "interval": [
+       -1.6564,
+       2.0791
+      ]
+     },
+     "days_better": 19
+    },
+    "together": {
+     "on_time": {
+      "mean": 0.0242,
+      "interval": [
+       0.0118,
+       0.0387
+      ]
+     },
+     "minutes": {
+      "mean": -1.2958,
+      "interval": [
+       -2.7519,
+       0.0765
+      ]
+     },
+     "km": {
+      "mean": 1.4888,
+      "interval": [
+       0.1636,
+       2.8905
+      ]
+     },
+     "days_better": 18
+    }
+   }
+  },
+  "each": {
+   "table": {
+    "recorded": {
+     "on_time": 0.7182,
+     "minutes": 188.7427,
+     "p90": 349.3315,
+     "km": 46.0852,
+     "busy_sd": 148.6117,
+     "busy": 329.3652
+    },
+    "fewest": {
+     "on_time": 0.7688,
+     "minutes": 173.7606,
+     "p90": 291.2075,
+     "km": 107.8531,
+     "busy_sd": 54.7619,
+     "busy": 494.6767
+    },
+    "recorded in order": {
+     "on_time": 0.6278,
+     "minutes": 221.1286,
+     "p90": 412.3963,
+     "km": 61.899,
+     "busy_sd": 174.1786,
+     "busy": 369.8694
+    },
+    "fewest in order": {
+     "on_time": 0.5496,
+     "minutes": 239.7657,
+     "p90": 397.066,
+     "km": 141.0064,
+     "busy_sd": 60.5551,
+     "busy": 578.5426
+    },
+    "nearest": {
+     "on_time": 0.7732,
+     "minutes": 170.6376,
+     "p90": 291.0648,
+     "km": 94.4016,
+     "busy_sd": 87.6123,
+     "busy": 459.7009
+    },
+    "same_way": {
+     "on_time": 0.8001,
+     "minutes": 160.9373,
+     "p90": 273.7177,
+     "km": 80.5002,
+     "busy_sd": 87.5191,
+     "busy": 423.5232
+    },
+    "soonest": {
+     "on_time": 0.8234,
+     "minutes": 154.3883,
+     "p90": 269.6219,
+     "km": 73.7259,
+     "busy_sd": 67.2437,
+     "busy": 404.2177
+    },
+    "cheapest": {
+     "on_time": 0.8546,
+     "minutes": 148.9975,
+     "p90": 255.1209,
+     "km": 58.1826,
+     "busy_sd": 80.0901,
+     "busy": 362.6333
+    },
+    "together": {
+     "on_time": 0.8708,
+     "minutes": 146.6045,
+     "p90": 242.1755,
+     "km": 57.7307,
+     "busy_sd": 76.2737,
+     "busy": 361.5552
+    },
+    "together again": {
+     "on_time": 0.8676,
+     "minutes": 146.2409,
+     "p90": 237.9445,
+     "km": 57.3022,
+     "busy_sd": 75.6574,
+     "busy": 361.1667
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.013,
+      "interval": [
+       0.0004,
+       0.0262
+      ]
+     },
+     "minutes": {
+      "mean": -2.7565,
+      "interval": [
+       -5.2746,
+       -0.3271
+      ]
+     },
+     "km": {
+      "mean": -0.8804,
+      "interval": [
+       -2.6792,
+       0.8646
+      ]
+     },
+     "days_better": 21
+    },
+    "together": {
+     "on_time": {
+      "mean": -0.0032,
+      "interval": [
+       -0.0154,
+       0.0094
+      ]
+     },
+     "minutes": {
+      "mean": -0.3636,
+      "interval": [
+       -1.8236,
+       1.0562
+      ]
+     },
+     "km": {
+      "mean": -0.4286,
+      "interval": [
+       -1.6238,
+       0.7464
+      ]
+     },
+     "days_better": 17
+    }
+   }
+  },
+  "promise3": {
+   "table": {
+    "recorded": {
+     "on_time": 0.5438,
+     "minutes": 188.814,
+     "p90": 344.9517,
+     "km": 45.1334,
+     "busy_sd": 144.5952,
+     "busy": 328.3935
+    },
+    "fewest": {
+     "on_time": 0.5608,
+     "minutes": 173.7641,
+     "p90": 291.272,
+     "km": 107.4443,
+     "busy_sd": 46.0749,
+     "busy": 497.3561
+    },
+    "recorded in order": {
+     "on_time": 0.4566,
+     "minutes": 224.7696,
+     "p90": 414.7082,
+     "km": 62.5796,
+     "busy_sd": 171.3193,
+     "busy": 372.8325
+    },
+    "fewest in order": {
+     "on_time": 0.3651,
+     "minutes": 243.4772,
+     "p90": 397.8472,
+     "km": 142.2497,
+     "busy_sd": 48.4071,
+     "busy": 584.602
+    },
+    "nearest": {
+     "on_time": 0.5723,
+     "minutes": 170.38,
+     "p90": 285.2139,
+     "km": 92.4723,
+     "busy_sd": 73.9063,
+     "busy": 456.6495
+    },
+    "same_way": {
+     "on_time": 0.5917,
+     "minutes": 160.8023,
+     "p90": 267.3903,
+     "km": 79.6705,
+     "busy_sd": 84.0152,
+     "busy": 422.9811
+    },
+    "soonest": {
+     "on_time": 0.6573,
+     "minutes": 154.0408,
+     "p90": 261.5552,
+     "km": 71.8598,
+     "busy_sd": 66.051,
+     "busy": 401.572
+    },
+    "cheapest": {
+     "on_time": 0.6622,
+     "minutes": 149.9941,
+     "p90": 252.0832,
+     "km": 57.6949,
+     "busy_sd": 76.7188,
+     "busy": 362.5702
+    },
+    "together": {
+     "on_time": 0.6848,
+     "minutes": 147.4622,
+     "p90": 243.855,
+     "km": 56.1998,
+     "busy_sd": 75.5885,
+     "busy": 361.4588
+    },
+    "together again": {
+     "on_time": 0.6883,
+     "minutes": 145.9773,
+     "p90": 230.5353,
+     "km": 59.374,
+     "busy_sd": 68.6441,
+     "busy": 370.7641
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0262,
+      "interval": [
+       0.0078,
+       0.046
+      ]
+     },
+     "minutes": {
+      "mean": -4.0168,
+      "interval": [
+       -6.2474,
+       -1.7868
+      ]
+     },
+     "km": {
+      "mean": 1.6791,
+      "interval": [
+       0.0637,
+       3.272
+      ]
+     },
+     "days_better": 22
+    },
+    "together": {
+     "on_time": {
+      "mean": 0.0036,
+      "interval": [
+       -0.0094,
+       0.0173
+      ]
+     },
+     "minutes": {
+      "mean": -1.4849,
+      "interval": [
+       -2.8338,
+       -0.1347
+      ]
+     },
+     "km": {
+      "mean": 3.1742,
+      "interval": [
+       1.7163,
+       4.5903
+      ]
+     },
+     "days_better": 19
+    }
+   }
+  },
+  "promise5": {
+   "table": {
+    "recorded": {
+     "on_time": 0.8247,
+     "minutes": 189.515,
+     "p90": 346.2803,
+     "km": 44.8244,
+     "busy_sd": 143.7867,
+     "busy": 327.5577
+    },
+    "fewest": {
+     "on_time": 0.8964,
+     "minutes": 173.5621,
+     "p90": 288.7829,
+     "km": 106.8946,
+     "busy_sd": 47.5062,
+     "busy": 495.9463
+    },
+    "recorded in order": {
+     "on_time": 0.7374,
+     "minutes": 224.7696,
+     "p90": 414.7082,
+     "km": 62.5796,
+     "busy_sd": 171.3193,
+     "busy": 372.8325
+    },
+    "fewest in order": {
+     "on_time": 0.6775,
+     "minutes": 243.4772,
+     "p90": 397.8472,
+     "km": 142.2497,
+     "busy_sd": 48.4071,
+     "busy": 584.602
+    },
+    "nearest": {
+     "on_time": 0.9026,
+     "minutes": 170.8372,
+     "p90": 289.6423,
+     "km": 92.9278,
+     "busy_sd": 77.4665,
+     "busy": 457.8766
+    },
+    "same_way": {
+     "on_time": 0.9308,
+     "minutes": 160.6022,
+     "p90": 270.0493,
+     "km": 79.8587,
+     "busy_sd": 86.8132,
+     "busy": 423.5162
+    },
+    "soonest": {
+     "on_time": 0.9317,
+     "minutes": 154.031,
+     "p90": 264.6738,
+     "km": 72.0538,
+     "busy_sd": 63.8172,
+     "busy": 402.4103
+    },
+    "cheapest": {
+     "on_time": 0.954,
+     "minutes": 149.9941,
+     "p90": 252.0832,
+     "km": 57.6949,
+     "busy_sd": 76.7188,
+     "busy": 362.5702
+    },
+    "together": {
+     "on_time": 0.9581,
+     "minutes": 147.4622,
+     "p90": 243.855,
+     "km": 56.1998,
+     "busy_sd": 75.5885,
+     "busy": 361.4588
+    },
+    "together again": {
+     "on_time": 0.9706,
+     "minutes": 144.4423,
+     "p90": 236.786,
+     "km": 55.2096,
+     "busy_sd": 70.1191,
+     "busy": 359.1706
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0166,
+      "interval": [
+       0.0065,
+       0.0275
+      ]
+     },
+     "minutes": {
+      "mean": -5.5518,
+      "interval": [
+       -7.8261,
+       -3.4472
+      ]
+     },
+     "km": {
+      "mean": -2.4853,
+      "interval": [
+       -3.783,
+       -1.188
+      ]
+     },
+     "days_better": 24
+    },
+    "together": {
+     "on_time": {
+      "mean": 0.0126,
+      "interval": [
+       0.0039,
+       0.0221
+      ]
+     },
+     "minutes": {
+      "mean": -3.0199,
+      "interval": [
+       -4.5713,
+       -1.5635
+      ]
+     },
+     "km": {
+      "mean": -0.9902,
+      "interval": [
+       -2.3307,
+       0.2318
+      ]
+     },
+     "days_better": 25
+    }
+   }
+  },
+  "fewer": {
+   "table": {
+    "fewest": {
+     "on_time": 0.6465,
+     "minutes": 202.0684,
+     "p90": 336.3358,
+     "km": 112.6927,
+     "busy_sd": 39.5323,
+     "busy": 555.4833
+    },
+    "fewest in order": {
+     "on_time": 0.4208,
+     "minutes": 288.7351,
+     "p90": 464.3827,
+     "km": 159.5221,
+     "busy_sd": 53.2673,
+     "busy": 673.9595
+    },
+    "nearest": {
+     "on_time": 0.6597,
+     "minutes": 198.2123,
+     "p90": 336.5469,
+     "km": 103.148,
+     "busy_sd": 71.985,
+     "busy": 529.8416
+    },
+    "same_way": {
+     "on_time": 0.7038,
+     "minutes": 186.4524,
+     "p90": 310.3186,
+     "km": 88.0306,
+     "busy_sd": 74.4602,
+     "busy": 489.6307
+    },
+    "soonest": {
+     "on_time": 0.7447,
+     "minutes": 179.0009,
+     "p90": 305.8883,
+     "km": 78.3373,
+     "busy_sd": 64.5342,
+     "busy": 463.4431
+    },
+    "cheapest": {
+     "on_time": 0.7618,
+     "minutes": 173.3328,
+     "p90": 288.4928,
+     "km": 65.85,
+     "busy_sd": 65.7872,
+     "busy": 428.9281
+    },
+    "together": {
+     "on_time": 0.7761,
+     "minutes": 170.9242,
+     "p90": 285.0571,
+     "km": 62.6515,
+     "busy_sd": 65.9741,
+     "busy": 423.5725
+    },
+    "together again": {
+     "on_time": 0.7892,
+     "minutes": 169.4486,
+     "p90": 271.8895,
+     "km": 64.3804,
+     "busy_sd": 65.6525,
+     "busy": 428.6575
+    }
+   },
+   "together_minus": {
+    "cheapest": {
+     "on_time": {
+      "mean": 0.0274,
+      "interval": [
+       0.008,
+       0.0483
+      ]
+     },
+     "minutes": {
+      "mean": -3.8842,
+      "interval": [
+       -7.1048,
+       -0.8039
+      ]
+     },
+     "km": {
+      "mean": -1.4695,
+      "interval": [
+       -4.2456,
+       1.5053
+      ]
+     },
+     "days_better": 20
+    },
+    "together": {
+     "on_time": {
+      "mean": 0.0131,
+      "interval": [
+       0.0004,
+       0.0269
+      ]
+     },
+     "minutes": {
+      "mean": -1.4755,
+      "interval": [
+       -3.1186,
+       0.0636
+      ]
+     },
+     "km": {
+      "mean": 1.7289,
+      "interval": [
+       -0.2803,
+       3.9095
+      ]
+     },
+     "days_better": 14
+    }
+   }
+  }
+ },
+ "parcels": 4693,
+ "checked": {
+  "days": 2040,
+  "wrong": 0
+ },
+ "small_decisions": {
+  "count": 281,
+  "same": 185,
+  "extra": 0.0177
+ }
+}

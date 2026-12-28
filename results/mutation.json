@@ -1,0 +1,331 @@
+{
+ "total": 65,
+ "caught": 65,
+ "changes": [
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: sees deliveries of the next hour",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: sees parcels accepted later",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: history includes today",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: overnight parcels used before they arrived",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: history of other couriers mixed in",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: farther parcels counted as nearer",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "features: time since last delivery negative",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/data.py",
+   "change": "station taken from all days",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/data.py",
+   "change": "final days begin inside the tuning days",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "band stretched to the wrong share",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "coverage ignores the lower end",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "within 30 minutes counts 40",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "median table trusts tiny groups",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "usual hour may be in the past",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "unknown courier treated as the first one",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "median line: far parcels count more",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "network: low and high ends swapped",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "network: embeddings ignored",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "network: last round kept instead of the best",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "network: seed not fixed",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "driving ignores the courier's pace",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "true stop times replaced by the guess",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "couriers drive ahead of the clock",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "dispatcher knows the true finishing time",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "wrong guesses do not reach the driving time",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "parcel delivered before it is picked up",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "lateness costs nothing",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "overtime costs nothing",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "nobody takes the break",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "insertion takes the dearest place",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "parcels on the vehicle taken back",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "parcels never delivered are forgotten",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "road factor left out",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "fewest picks the fullest hand",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "limit on full hands ignored",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "least regret first",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "polishing accepts worse moves",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "programme may leave parcels out",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "programme looks for the dearest choice",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "the heuristic's plan is not offered",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/check.py",
+   "change": "checker: pick-up before acceptance tolerated",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/check.py",
+   "change": "checker: overlapping stops tolerated",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/check.py",
+   "change": "checker: missing parcels tolerated",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/staffing.py",
+   "change": "staffing: empty hours allowed",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/staffing.py",
+   "change": "staffing: work may wait all day",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/staffing.py",
+   "change": "staffing: target load ignored",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/staffing.py",
+   "change": "staffing: the break is paid",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/effect.py",
+   "change": "effect: couriers not held fixed",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/effect.py",
+   "change": "effect: everybody matched with the first one",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "similar parcels: today's deliveries used",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "similar parcels: age ignored",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "similar parcels: accept time ignored",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/features.py",
+   "change": "similar parcels: not the middle one",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/data.py",
+   "change": "two regions put on top of each other",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/data.py",
+   "change": "a degree east as long as a degree north",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/data.py",
+   "change": "accept positions without a signal kept",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "both usual-hour rules use the same column",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/eta.py",
+   "change": "band width before calibration",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/effect.py",
+   "change": "effect: waves of one courier taken as independent",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/effect.py",
+   "change": "effect: pairs of one courier taken as independent",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/effect.py",
+   "change": "effect: unlike partners accepted",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/policies.py",
+   "change": "heuristic keeps stale costs",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "parcels handed over after the courier has left",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "early parcels wait for the next arrival, not for the first shift",
+   "caught": true
+  },
+  {
+   "file": "src/lastmile/sim.py",
+   "change": "slowest tenth is the median",
+   "caught": true
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "together": "together again",
+ "at_once": "cheapest",
+ "cases": {
+  "draw 11": {
+   "region_days": 30,
+   "parcels": 4693,
+   "wrong": 0,
+   "together again": 0.883,
+   "cheapest": 0.8671,
+   "on_time": {
+    "mean": 0.0159,
+    "interval": [
+     0.0034,
+     0.0289
+    ]
+   },
+   "minutes": {
+    "mean": -2.9348,
+    "interval": [
+     -5.5665,
+     -0.5811
+    ]
+   }
+  },
+  "draw 12": {
+   "region_days": 30,
+   "parcels": 4693,
+   "wrong": 0,
+   "together again": 0.8727,
+   "cheapest": 0.8468,
+   "on_time": {
+    "mean": 0.0259,
+    "interval": [
+     0.0105,
+     0.0424
+    ]
+   },
+   "minutes": {
+    "mean": -3.6668,
+    "interval": [
+     -5.9742,
+     -1.3098
+    ]
+   }
+  },
+  "draw 13": {
+   "region_days": 30,
+   "parcels": 4693,
+   "wrong": 0,
+   "together again": 0.8886,
+   "cheapest": 0.8556,
+   "on_time": {
+    "mean": 0.033,
+    "interval": [
+     0.0192,
+     0.048
+    ]
+   },
+   "minutes": {
+    "mean": -3.2465,
+    "interval": [
+     -5.3505,
+     -1.0416
+    ]
+   }
+  },
+  "draw 14": {
+   "region_days": 30,
+   "parcels": 4693,
+   "wrong": 0,
+   "together again": 0.8919,
+   "cheapest": 0.8702,
+   "on_time": {
+    "mean": 0.0217,
+    "interval": [
+     0.0051,
+     0.0383
+    ]
+   },
+   "minutes": {
+    "mean": -2.0133,
+    "interval": [
+     -4.1151,
+     0.0303
+    ]
+   }
+  },
+  "other days": {
+   "region_days": 84,
+   "parcels": 13359,
+   "wrong": 0,
+   "together again": 0.895,
+   "cheapest": 0.8727,
+   "on_time": {
+    "mean": 0.0223,
+    "interval": [
+     0.0144,
+     0.0302
+    ]
+   },
+   "minutes": {
+    "mean": -1.9735,
+    "interval": [
+     -3.2973,
+     -0.6832
+    ]
+   }
+  }
+ }
+}
